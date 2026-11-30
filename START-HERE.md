@@ -1,11 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 29 Nov 2026 V2": schedule build 1 (admin 158) filed, not yet pushed; the schedule is worked on again (§589).
+**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 29 Nov 2026 V2": schedule 159 filed, not yet pushed; schedule 158 served.
 
-**LIVE, verified at the pushed commit, 29 Nov 2026: auction admin 458 · staff (index) 297 · mobile 19 · schedule admin 157 / staff 55** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read at auction `4b28712` (versions.json on all three 297 / 19 / 458, and with `b` added), about 8:55 PM in his Chrome / schedule `1cd7540` (55 / 157); the last release: build 578 — staff 297 / admin 458 (the Loose line; results publish by themselves on any admin page; Rules 5.9, 6.41) — by him with ▶ RELEASE, committed about 8:12 PM 29 Nov (tests `0192430`, auction `4b28712`, hub `a51d5f2`).**
+**LIVE, verified at the pushed commit, 30 Nov 2026: auction admin 458 · staff (index) 297 · mobile 19 · schedule admin 158 / staff 55** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 11:07 AM 30 Nov in his Chrome: auction at `5d8ec45` (all three 297 / 19 / 458, unchanged since build 578) / schedule `bb05315` (55 / 158); the last release: schedule build 1 — admin 158 (the folding menu, the page box, Reset Schedule) — by him with ▶ RELEASE, committed about 11:03 AM 30 Nov (schedule `bb05315`, tests `7147e84`, hub `ee77db3`); his *"pushed.  working."*.**
 
-**FILED, NOT YET PUSHED: schedule admin 158** (schedule build 1: the folding menu, the page box, Reset Schedule; staff 55 unchanged) — goes with his next ▶ RELEASE (schedule, tests, hub); the vacation sites do not change. Schedule BUILD-LOG 158; `tests/docs/sched-build1/`.
+**FILED, NOT YET PUSHED: schedule admin 159** (schedule 159: the shift paste reads his tables; staff 55 unchanged) — goes with his next ▶ RELEASE (schedule, tests, hub); the vacation sites do not change. Schedule BUILD-LOG 159; `tests/docs/sched-build2/`.
 
 
 
@@ -160,6 +160,7 @@ What they share — why a change to one can break the other:
 36. **EVERY POP-UP BOX: OPENS AT ITS TOP · ITS EXIT PINNED AT ITS BOTTOM · THE PAGE BEHIND HELD — owner, 26 Nov 2026 7:27 AM (DECISIONS §571), verbatim:** *"every pop up always opens scrolled to the top.  every pop up always shows exit click pinned to bottom of pop up.  every pop up screen always blocks scrolling on page behind it."* Kept in ONE place for every `.modal` box, today's and any later one: the box watcher (`_alBoxWatch`: `_alTopNew` puts a newly shown box and everything in it that scrolls at its top; `_alLock` holds the page) and the CSS that sticks each box's button row to its bottom (build 556). A new box is a `.modal` with a `.modal-content` and its button row last. Gate: `tests/test-563-alerts-open.mjs` part B checks all three on every box, each made taller than the screen.
 
 37. **NEVER SHOW STAFF OLD INFORMATION AS IF IT WERE CURRENT — owner, 29 Nov 2026 9:56 PM (DECISIONS §588), verbatim:** *"I very much dislike users being shown bad information.  A loading or refreshing sign would always be better than bad information.  Especially when paired with a notification that the connection may be slow."* When a page cannot be sure what it shows is current (brought back after sleeping, connection lost or slow, first paint before the server answers), it shows a loading / refreshing sign — with the slow-connection notice when the wait is long — rather than the old picture. Not for ordinary seconds of delay while another person's bid travels (*"since then all sites would always be loading or refreshing"*): the rule is for large breaches of wrong data shown.
+38. **ONE NUMBER PER BUILD — owner, 30 Nov 2026 1:18 PM (DECISIONS §603), verbatim:** *"Also stop giving two different build numbers for each build"*. A schedule build is named by its admin page's number only ("schedule 159"); never a second count beside it.
 
 **The paperwork — at these moments, these files, EVERY time**
 

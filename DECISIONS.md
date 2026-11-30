@@ -607,12 +607,17 @@
 | §590 |  | THE SCHEDULE QUEUE: TESTS AS ROBUST AS THE AUCTION'S FIRST; SEPARATE DATABASES EXPLORED; SHIFT DELETING; CLEAR FROM SETUP; A COLLAPSIBLE MENU — 30 Nov 2026 8:29 AM |  |
 | §591 |  | CARRY THE VACATION SITE'S IMPROVEMENTS TO THE SCHEDULE WITHOUT AN ITEM-BY-ITEM REVIEW; THE SCHEDULE IS IN DESIGN, NOT IN USE; NEW DATA QUICKLY, NOT INSTANTLY — 30 Nov 2026 8:35 AM |  |
 | §592 |  | THE SCHEDULE STAYS ON FIRESTORE, WITH SERVER JOBS AS NEEDED; MOSTLY READ-ONLY FROM THE VACATION SITES; USER INFO MAY NEED READ/WRITE; FTE SEPARATE — 30 Nov 2026 8:46 AM |  |
-| §593 |  | WIPE THE SCHEDULE ENTIRELY, BEHIND TYPING RESET, AND IT MUST NOT CHANGE ANYTHING ON A VACATION SITE; ONLY APPROVED GMAIL USERS READ ANY DATA; INITIALS UNIQUE ACROSS MD AND CRNA; THE PLAN ORDER AGREED — 30 Nov 2026 8:56 AM | FILED (schedule admin 158) |
-| §594 |  | THE SCHEDULE'S CONFIRMATIONS USE THE VACATION SITE'S OWN BOX, IN BUILD 1 — 30 Nov 2026 9:14 AM | FILED (schedule admin 158) |
-| §595 |  | SCHEDULE BUILD 1: GO, HERE, WITH HELPERS; A MENU CHOICE OPENS THE NEW PAGE AT ITS TOP — 30 Nov 2026 9:19 AM | FILED (schedule admin 158) |
-| §596 |  | "RESET SCHEDULE", NOT "WIPE"; TYPE RESET; THE BOX SAYS IT REMOVES EVERY SHIFT, ASSIGNMENT AND GROUP; THE MENU TEST PAGE APPROVED — 30 Nov 2026 9:28 AM | FILED (schedule admin 158) |
-| §597 |  | RESET SCHEDULE IS A TESTING TOOL, KEPT IN THE MENU FOR GOOD — 30 Nov 2026 9:37 AM | FILED (schedule admin 158) |
-| §598 |  | RESET SCHEDULE: IN THE MENU, BUT BEHIND LAYERS AND WARNINGS — 30 Nov 2026 9:38 AM | FILED (schedule admin 158) |
+| §593 |  | WIPE THE SCHEDULE ENTIRELY, BEHIND TYPING RESET, AND IT MUST NOT CHANGE ANYTHING ON A VACATION SITE; ONLY APPROVED GMAIL USERS READ ANY DATA; INITIALS UNIQUE ACROSS MD AND CRNA; THE PLAN ORDER AGREED — 30 Nov 2026 8:56 AM | BUILT (schedule admin 158) |
+| §594 |  | THE SCHEDULE'S CONFIRMATIONS USE THE VACATION SITE'S OWN BOX, IN BUILD 1 — 30 Nov 2026 9:14 AM | BUILT (schedule admin 158) |
+| §595 |  | SCHEDULE BUILD 1: GO, HERE, WITH HELPERS; A MENU CHOICE OPENS THE NEW PAGE AT ITS TOP — 30 Nov 2026 9:19 AM | BUILT (schedule admin 158) |
+| §596 |  | "RESET SCHEDULE", NOT "WIPE"; TYPE RESET; THE BOX SAYS IT REMOVES EVERY SHIFT, ASSIGNMENT AND GROUP; THE MENU TEST PAGE APPROVED — 30 Nov 2026 9:28 AM | BUILT (schedule admin 158) |
+| §597 |  | RESET SCHEDULE IS A TESTING TOOL, KEPT IN THE MENU FOR GOOD — 30 Nov 2026 9:37 AM | BUILT (schedule admin 158) |
+| §598 |  | RESET SCHEDULE: IN THE MENU, BUT BEHIND LAYERS AND WARNINGS — 30 Nov 2026 9:38 AM | BUILT (schedule admin 158) |
+| §599 |  | THE SHIFT CATALOG'S "PASTE A LIST OF SHIFTS" MUST BE SMARTER — 30 Nov 2026 11:12 AM | FILED (schedule admin 159) |
+| §600 |  | THE SMARTER PASTE READS HIS SHIFT TABLES; DAY NOTES BECOME STAFFING RULES; BUILD HERE — 30 Nov 2026 ~11:20 AM | FILED (schedule admin 159) |
+| §601 |  | A HEADING THAT SAYS CRNA OR MD MARKS EVERY SHIFT UNDER IT; "IT NEEDS TO BE A SMART SHIFT BUILDER" — 30 Nov 2026 1:17 PM |  |
+| §602 |  | A PASTED NAME THAT MATCHES AN EXISTING SHIFT UPDATES IT — 30 Nov 2026 ~1:20 PM |  |
+| §603 |  | ONE NUMBER PER BUILD — 30 Nov 2026 1:18 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9784,3 +9789,18 @@ Session "Vacation Auction 29 Nov 2026 V2", schedule build 1. **Verbatim:** *"wow
 
 ## §598 — RESET SCHEDULE: IN THE MENU, BUT BEHIND LAYERS AND WARNINGS — 30 Nov 2026 9:38 AM
 Session "Vacation Auction 29 Nov 2026 V2", one minute after §597. **Verbatim:** *"I want it in menu, but tucked behind multiple layers and warnings"*. RULED (Claude's how-to-build, the vacation Reset Auction pattern — a collapsed card and a red second confirmation): (1) the Reset Schedule page opens on a warning, "For testing only. A schedule is built up over time and is almost never reset."; the reset itself sits in a fold that starts closed; (2) its button opens a first box — a testing tool, removes every shift, every assignment and every group — [Cancel] / red [Continue]; (3) a second box: the counts, the backup line, "Type reset to confirm.", red [Reset the schedule]. The fold closes again after every reset or cancel.
+
+## §599 — THE SHIFT CATALOG'S "PASTE A LIST OF SHIFTS" MUST BE SMARTER — 30 Nov 2026 11:12 AM
+Session "Vacation Auction 29 Nov 2026 V2", after schedule 158 was released. His screenshot (schedule admin 158, Shift Catalog → Paste a list of shifts, "update shifts that already exist" ticked): he pasted lines like `D8 , 715-1545`, `D12,  715-1945`, `Swing8-1 ,  1000-1830`, `EV4 ,1515-1915`, `D8 + EV4`, `OB-D8` …; the preview read "This would 23 rejected" and rejected every line: "start time — Use a 24-hour time — 0730, 7:30 or 07.30." **Verbatim:** *"I need this to be smarter"*. RULED: the paste reads shifts the way he types them (to be planned and put to him before building, §0).
+
+## §600 — THE SMARTER PASTE READS HIS SHIFT TABLES; DAY NOTES BECOME STAFFING RULES; BUILD HERE — 30 Nov 2026 ~11:20 AM
+Session "Vacation Auction 29 Nov 2026 V2", after §599. He showed the two tables he wants to paste from ("CRNA Shift Definitions": `D8 | 715-1545`, `D4 | 715-1115 (as needed)`, `N8 | 2315-745 (Sun)`, `N12 | 1915-745 (M-Sat)`, `D8 + EV4 | 715-1945 (as needed)` …; "MD Shift Definitions": `AIC | 730-1600`, `PACU MD | 730-1530`, `OB-D10 (MD) | 730-1730 (every 2nd/4th Tuesday and every Wednesday)`, `OB-D12 (MD) | 730-1930 (every Monday)` …), verbatim *"ideally, could work from this"* · *"and this"*. Plan `tests/docs/sched-build2/PLAN.md` put to him. His picks: **"Turn days into rules"** (named days become a 1-person staffing rule; "(as needed)" none; notes today's rules cannot hold are listed for him to set by hand) and **"Build here"**. RULED: schedule build 2 (admin 159), built in this session.
+
+## §601 — A HEADING THAT SAYS CRNA OR MD MARKS EVERY SHIFT UNDER IT; "IT NEEDS TO BE A SMART SHIFT BUILDER" — 30 Nov 2026 1:17 PM
+Session "Vacation Auction 29 Nov 2026 V2", schedule admin 159 filed, not yet released. **Verbatim:** *"If it has cRNA at the top and it clearly applies to all shifts, then those shifts should be labeled as cRNA shifts. Same if it says MD at the top. It needs to be a smart shift builder."* RULED: folded into build 159 before its release — a heading line naming CRNA or MD sets that role on every shift below it (a row's own "(MD)" or role column still wins); the preview shows the heading and what it set.
+
+## §602 — A PASTED NAME THAT MATCHES AN EXISTING SHIFT UPDATES IT — 30 Nov 2026 ~1:20 PM
+Session "Vacation Auction 29 Nov 2026 V2", with §601. Asked: a pasted name matching a shift already in the catalog (the paste matched only by internal code, so "Eye Call" could be added beside an existing "Eye Call" whose code is EYE). His pick: **"Update the existing shift (Recommended)"**. RULED: a pasted name equal to an existing shift's name (capitals and spaces ignored) updates that shift and the preview lists it under CHANGED; folded into build 159 before its release.
+
+## §603 — ONE NUMBER PER BUILD — 30 Nov 2026 1:18 PM
+Session "Vacation Auction 29 Nov 2026 V2". Claude had been naming schedule builds twice ("schedule build 1 = admin 158", "schedule build 2 (admin 159)"). **Verbatim:** *"Also stop giving two different build numbers for each build"* RULED (START-HERE rule 38): a schedule build is named by its admin page's build number only ("schedule 159"); no second count. The auction keeps its own single build number (e.g. "build 578"), with the page numbers it serves given only where a served-version check needs them.
