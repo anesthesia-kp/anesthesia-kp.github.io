@@ -1,9 +1,10 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 29 Nov 2026** — session "Vacation Auction 28 Nov 2026 V1" (continued 29 Nov): build 577 released (§585); build 578 planned, to be built next session after his go (§586).
+**LAST REVISED: 29 Nov 2026** — session "Vacation Auction 29 Nov 2026 V1": build 578 filed (§586, §587), waiting for his ▶ RELEASE.
 
 **LIVE, verified at the pushed commit, 29 Nov 2026: auction admin 457 · staff (index) 296 · mobile 19 · schedule admin 157 / staff 55** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read at auction `95fdad4` (versions.json on all three 296 / 19 / 457, and with `b` added), about 10:56 AM in his Chrome / schedule `1cd7540` (55 / 157); the last release: build 577 — staff 296 / admin 457 + the mail server (push alerts that stop: B and C, Rules 7.11) — by him with ▶ RELEASE, committed about 10:43 AM 29 Nov (tests `18c9898`, auction `95fdad4`, hub `64ef9ab`).**
+**FILED, NOT YET PUSHED: build 578 — staff 297 / admin 458 (under Loose staff see "You can remove any of your bids while bidding is open."; any admin page publishes a completed phase's results once every results e-mail is sent; Rules 5.9, 6.41; §586, §587), filed 29 Nov 2026 ~8:10 PM; goes with his next ▶ RELEASE to all three sites (pages only).**
 
 
 
