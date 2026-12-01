@@ -619,14 +619,22 @@
 | §602 |  | A PASTED NAME THAT MATCHES AN EXISTING SHIFT UPDATES IT — 30 Nov 2026 ~1:20 PM | BUILT (schedule admin 159) |
 | §603 |  | ONE NUMBER PER BUILD — 30 Nov 2026 1:18 PM | LIVE |
 | §604 |  | SQ-8: STAFFING RULES PICKED OUT OF A PASTED DOCUMENT — THE STRICT PASTE, NOT AN AI — 30 Nov 2026 2:39 PM | OPEN (SQ-8) |
-| §605 |  | THE SHIFT PASTE MUST READ HIS CRNA TABLE AS COPIED; A SHIFT WITH NO DAYS GIVEN IS MON–FRI — 30 Nov 2026 3:15–3:16 PM | FILED (schedule admin 160) |
-| §606 |  | A STAFFING RULE FOR CERTAIN WEEKS OF THE MONTH ("1ST AND 3RD TUESDAY") IS BUILT IN SCHEDULE 160 — 30 Nov 2026 3:17 PM | FILED (schedule admin 160) |
-| §607 |  | SITE CODES IN SHIFT NAMES ("R" = RICHMOND), EDITABLE BY HIM — 30 Nov 2026 3:20 PM | FILED (schedule admin 160) |
-| §608 |  | "EVERY WEEKNIGHT" IS MON–FRI — 30 Nov 2026 3:21 PM | FILED (schedule admin 160) |
-| §609 |  | CODES ALSO NAME SHIFT FAMILIES ("OB"); "NO CODE" IS A CHOICE HE SETS — OAKLAND FOR THIS SCHEDULE — 30 Nov 2026 3:21–3:22 PM | FILED (schedule admin 160) |
-| §610 |  | "DEFAULT SITE" — 30 Nov 2026 3:23 PM | FILED (schedule admin 160) |
-| §611 |  | "CALL" IN A NAME → THE CALL FAMILY; CODES ARE WHOLE WORDS ANYWHERE IN A NAME; "GROUPS OF SHIFTS" = SHIFT FAMILIES — 30 Nov 2026 3:24 PM | FILED (schedule admin 160) |
-| §612 |  | GO: BUILD SCHEDULE 160 HERE — 30 Nov 2026 3:24 PM | FILED (schedule admin 160) |
+| §605 |  | THE SHIFT PASTE MUST READ HIS CRNA TABLE AS COPIED; A SHIFT WITH NO DAYS GIVEN IS MON–FRI — 30 Nov 2026 3:15–3:16 PM | BUILT (schedule admin 160) |
+| §606 |  | A STAFFING RULE FOR CERTAIN WEEKS OF THE MONTH ("1ST AND 3RD TUESDAY") IS BUILT IN SCHEDULE 160 — 30 Nov 2026 3:17 PM | BUILT (schedule admin 160) |
+| §607 |  | SITE CODES IN SHIFT NAMES ("R" = RICHMOND), EDITABLE BY HIM — 30 Nov 2026 3:20 PM | BUILT (schedule admin 160) |
+| §608 |  | "EVERY WEEKNIGHT" IS MON–FRI — 30 Nov 2026 3:21 PM | BUILT (schedule admin 160) |
+| §609 |  | CODES ALSO NAME SHIFT FAMILIES ("OB"); "NO CODE" IS A CHOICE HE SETS — OAKLAND FOR THIS SCHEDULE — 30 Nov 2026 3:21–3:22 PM | BUILT (schedule admin 160) |
+| §610 |  | "DEFAULT SITE" — 30 Nov 2026 3:23 PM | BUILT (schedule admin 160) |
+| §611 |  | "CALL" IN A NAME → THE CALL FAMILY; CODES ARE WHOLE WORDS ANYWHERE IN A NAME; "GROUPS OF SHIFTS" = SHIFT FAMILIES — 30 Nov 2026 3:24 PM | BUILT (schedule admin 160) |
+| §612 |  | GO: BUILD SCHEDULE 160 HERE — 30 Nov 2026 3:24 PM | BUILT (schedule admin 160) |
+| §613 |  | REMOVE THE "PROVISIONAL TIMES" CHECKBOX ("?") — 30 Nov 2026 4:10 PM | BUILT (schedule admin 161) |
+| §614 |  | GO: BUILD SCHEDULE 161 (SQ-9) HERE — 30 Nov 2026 4:12 PM | BUILT (schedule admin 161) |
+| §615 |  | NO STAFFING RULE UNLESS THE PASTE GIVES A NUMBER OF PEOPLE; THE PASTED 1-PERSON RULES TO GO — 30 Nov 2026 4:16–4:17 PM | BUILT (schedule admin 162) |
+| §616 |  | CLAUDE REMOVES THE PASTED 1-PERSON RULES IN HIS CHROME — 30 Nov 2026 4:22 PM | DONE (his Chrome) |
+| §617 |  | THE PASTE NEVER MAKES A STAFFING RULE; THE DAYS ARE SHOWN TO SET BY HAND — 30 Nov 2026 4:30 PM |  |
+| §618 |  | …UNLESS THE PASTE SPECIFIES A RULE — 30 Nov 2026 4:31 PM |  |
+| §619 |  | GO: SCHEDULE 162 HERE; A NUMBER WITH NO DAYS IS MON–FRI — 30 Nov 2026 4:32 PM |  |
+| §620 |  | A PASTED RULE THAT CONTRADICTS AN EXISTING ONE — PROPOSED, NOT RULED — 30 Nov 2026 4:47 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9840,3 +9848,28 @@ Session "Vacation Auction 30 Nov 2026 V1", with §609–§610. **Verbatim:** *"C
 
 ## §612 — GO: BUILD SCHEDULE 160 HERE — 30 Nov 2026 3:24 PM
 Session "Vacation Auction 30 Nov 2026 V1". Plan complete (`tests/docs/sched-build3/PLAN.md`, §605–§611). **Verbatim:** *"families still good"* · *"go"*. RULED: schedule 160 built in this session.
+
+## §613 — REMOVE THE "PROVISIONAL TIMES" CHECKBOX ("?") — 30 Nov 2026 4:10 PM
+Session "Vacation Auction 30 Nov 2026 V1", after the hand-over. He asked what the "?" checkbox beside each shift's times is (his screenshot, Shift Catalog rows); Claude: it marks a shift's times provisional (not sure yet) — the length shows grey "provisional ·" and the catalog's problem counts list it; offered to relabel it "unsure". **Verbatim:** *"i think just remove it"*. RULED: the provisional mark comes off the schedule admin's screens (plan in the chat, SQ-9 in `TODO.md`); nothing built until his go.
+
+## §614 — GO: BUILD SCHEDULE 161 (SQ-9) HERE — 30 Nov 2026 4:12 PM
+Session "Vacation Auction 30 Nov 2026 V1". Plan in the chat (§613: the provisional mark off every schedule admin screen; it supersedes the 16 Aug design note "an estimated time stays provisional until accepted"). **Verbatim:** *"go"*. RULED: schedule 161 built in this session.
+
+## §615 — NO STAFFING RULE UNLESS THE PASTE GIVES A NUMBER OF PEOPLE; THE PASTED 1-PERSON RULES TO GO — 30 Nov 2026 4:16–4:17 PM
+Session "Vacation Auction 30 Nov 2026 V1", after schedule 160's release (§605–§608 made a 1-person rule from every pasted line). **Verbatim:** *"I actually don't like that the rule for 1 person is assigned automatically, that doesn't make sense to me.  go in and update all current shifts with 1 assignment to 0."* · *"if there's no information in the paste about # of people, don't create a rule"*. RULED: a paste makes a staffing rule only when it says how many people. Put to him (open): (1) Claude cannot change the live data — every site write is his (START-HERE rule 4) — so the existing pasted rules need a page tool or his hand; "0" means "nobody needed", which is not the same as no rule ("not asked for", §9); (2) where the pasted DAYS go when no number is given. Nothing built.
+
+## §616 — CLAUDE REMOVES THE PASTED 1-PERSON RULES IN HIS CHROME — 30 Nov 2026 4:22 PM
+Session "Vacation Auction 30 Nov 2026 V1", answering §615's questions. **Verbatim:** *"Use chrome  control. Go"*. RULED: Claude removes, on the live schedule admin page in his Chrome (his sign-in, the page's own staffing box, each removal audited by the page), every staffing rule that asks for exactly 1 person; a shift with any rule for another number is left untouched and reported. "Go" read as Claude's recommendation on question 2 (remove, not 0). Question 3 (pasted days without a number) and schedule 162 are put to him after.
+**DONE 30 Nov 2026 ~4:30 PM (Claude, his Chrome, live schedule admin 160):** of 52 shifts, 45 had staffing rules; the 44 whose every rule asked for exactly 1 person had them removed through each shift's staffing box (Remove + the page's confirm; each removal audited by the page). Left untouched: D10 (weekdays, 4 people). Checked after a fresh reload: 1 shift with rules (D10), 51 with none.
+
+## §617 — THE PASTE NEVER MAKES A STAFFING RULE; THE DAYS ARE SHOWN TO SET BY HAND — 30 Nov 2026 4:30 PM
+Session "Vacation Auction 30 Nov 2026 V1", §615's question 3. Put to him: (1) a note with a number makes a rule with that number; (2) days with no number → no rule, the days shown in the preview; (3) no note → no rule (no Mon–Fri default); (4) "(as needed)" no rule. **Verbatim:** *"No rule. Agree with 2/3"*. Read as: (1) declined — a paste makes NO staffing rule, number or not; (2) and (3) agreed. Supersedes §605's Mon–Fri default, §608's weeknight rule-making and the paste half of §600/§606 (the "certain weeks of the month" rule stays in the staffing box). Schedule 162, plan in the chat.
+
+## §618 — …UNLESS THE PASTE SPECIFIES A RULE — 30 Nov 2026 4:31 PM
+Session "Vacation Auction 30 Nov 2026 V1", amending §617 one minute later. **Verbatim:** *"Unless the paste specifies a rule"*. RULED: a paste makes a staffing rule only when its line says how many people ("(Sun, 2)", "(M-F x2)", "(2 people, Sat-Sun)", "D6 (x3)"); with no number, no rule and the days are shown in the preview. Proposed by Claude, to confirm: a number with no days → Mon–Fri (his §605 "If days not specified, should be M-F").
+
+## §619 — GO: SCHEDULE 162 HERE; A NUMBER WITH NO DAYS IS MON–FRI — 30 Nov 2026 4:32 PM
+Session "Vacation Auction 30 Nov 2026 V1". Plan in the chat (§618: a rule only when a line gives a number of people; days with no number listed to set by hand; no note / "(as needed)" no rule; shifts with rules untouched). Asked: Mon–Fri for a number with no days, and build here or next. **Verbatim:** *"Go"*. RULED: Mon–Fri confirmed; schedule 162 built in this session.
+
+## §620 — A PASTED RULE THAT CONTRADICTS AN EXISTING ONE — PROPOSED, NOT RULED — 30 Nov 2026 4:47 PM
+Session "Vacation Auction 30 Nov 2026 V1". Asked whether a paste may replace a shift's existing rules. **Verbatim:** *"Perhaps if a new rule is pasted that contradicts existing rule?"* Put to him (Claude's recommendation): a pasted rule for the SAME days as an existing rule replaces that rule's number; for other or overlapping days it is added after the existing rules, so on the days it names it wins (the page's "last match wins"), and the other days keep their rules; an identical rule changes nothing; the preview says "replaces …" / "adds …". Folded into schedule 162 (filed, not pushed) if he says go. Nothing built.
