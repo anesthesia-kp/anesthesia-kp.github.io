@@ -634,7 +634,7 @@
 | §617 |  | THE PASTE NEVER MAKES A STAFFING RULE; THE DAYS ARE SHOWN TO SET BY HAND — 30 Nov 2026 4:30 PM |  |
 | §618 |  | …UNLESS THE PASTE SPECIFIES A RULE — 30 Nov 2026 4:31 PM |  |
 | §619 |  | GO: SCHEDULE 162 HERE; A NUMBER WITH NO DAYS IS MON–FRI — 30 Nov 2026 4:32 PM |  |
-| §620 |  | A PASTED RULE THAT CONTRADICTS AN EXISTING ONE — PROPOSED, NOT RULED — 30 Nov 2026 4:47 PM |  |
+| §620 |  | A PASTED RULE THAT CONTRADICTS AN EXISTING ONE — PROPOSED, NOT RULED — 30 Nov 2026 4:47 PM | REMOVED FOR NOW |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9873,3 +9873,4 @@ Session "Vacation Auction 30 Nov 2026 V1". Plan in the chat (§618: a rule only 
 
 ## §620 — A PASTED RULE THAT CONTRADICTS AN EXISTING ONE — PROPOSED, NOT RULED — 30 Nov 2026 4:47 PM
 Session "Vacation Auction 30 Nov 2026 V1". Asked whether a paste may replace a shift's existing rules. **Verbatim:** *"Perhaps if a new rule is pasted that contradicts existing rule?"* Put to him (Claude's recommendation): a pasted rule for the SAME days as an existing rule replaces that rule's number; for other or overlapping days it is added after the existing rules, so on the days it names it wins (the page's "last match wins"), and the other days keep their rules; an identical rule changes nothing; the preview says "replaces …" / "adds …". Folded into schedule 162 (filed, not pushed) if he says go. Nothing built.
+**4:47–4:49 PM:** *"Not sure though"* · *"Remove this idea for now"* — REMOVED FOR NOW (TODO CLOSED / DECLINED table). Schedule 162 shipped without it.
