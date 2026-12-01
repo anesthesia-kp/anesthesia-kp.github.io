@@ -1,9 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 29 Nov 2026 V2": schedule 159 served; the session closed.
+**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 30 Nov 2026 V1": schedule 160 filed (his CRNA table pastes as copied; monthly-week staffing rules; codes in shift names).
 
 **LIVE, verified at the pushed commit, 30 Nov 2026: auction admin 458 · staff (index) 297 · mobile 19 · schedule admin 159 / staff 55** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 2:28 PM 30 Nov in his Chrome: auction at `5d8ec45` (all three 297 / 19 / 458, unchanged since build 578) / schedule `a17e099` (55 / 159); the last release: schedule 159 (the shift paste reads his tables) — by him with ▶ RELEASE, committed about 2:09 PM 30 Nov (schedule `a17e099`, tests `d388e9f`, hub `13e80e6`); his *"pushed.  better."*.**
+
+**FILED, NOT YET PUSHED: schedule admin 160** (staff 55 unchanged) — DECISIONS §605–§612, BUILD-LOG 160; goes with his next ▶ RELEASE (schedule, tests, hub).
 
 
 

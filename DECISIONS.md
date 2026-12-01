@@ -618,6 +618,15 @@
 | §601 |  | A HEADING THAT SAYS CRNA OR MD MARKS EVERY SHIFT UNDER IT; "IT NEEDS TO BE A SMART SHIFT BUILDER" — 30 Nov 2026 1:17 PM | BUILT (schedule admin 159) |
 | §602 |  | A PASTED NAME THAT MATCHES AN EXISTING SHIFT UPDATES IT — 30 Nov 2026 ~1:20 PM | BUILT (schedule admin 159) |
 | §603 |  | ONE NUMBER PER BUILD — 30 Nov 2026 1:18 PM | LIVE |
+| §604 |  | SQ-8: STAFFING RULES PICKED OUT OF A PASTED DOCUMENT — THE STRICT PASTE, NOT AN AI — 30 Nov 2026 2:39 PM | OPEN (SQ-8) |
+| §605 |  | THE SHIFT PASTE MUST READ HIS CRNA TABLE AS COPIED; A SHIFT WITH NO DAYS GIVEN IS MON–FRI — 30 Nov 2026 3:15–3:16 PM | FILED (schedule admin 160) |
+| §606 |  | A STAFFING RULE FOR CERTAIN WEEKS OF THE MONTH ("1ST AND 3RD TUESDAY") IS BUILT IN SCHEDULE 160 — 30 Nov 2026 3:17 PM | FILED (schedule admin 160) |
+| §607 |  | SITE CODES IN SHIFT NAMES ("R" = RICHMOND), EDITABLE BY HIM — 30 Nov 2026 3:20 PM | FILED (schedule admin 160) |
+| §608 |  | "EVERY WEEKNIGHT" IS MON–FRI — 30 Nov 2026 3:21 PM | FILED (schedule admin 160) |
+| §609 |  | CODES ALSO NAME SHIFT FAMILIES ("OB"); "NO CODE" IS A CHOICE HE SETS — OAKLAND FOR THIS SCHEDULE — 30 Nov 2026 3:21–3:22 PM | FILED (schedule admin 160) |
+| §610 |  | "DEFAULT SITE" — 30 Nov 2026 3:23 PM | FILED (schedule admin 160) |
+| §611 |  | "CALL" IN A NAME → THE CALL FAMILY; CODES ARE WHOLE WORDS ANYWHERE IN A NAME; "GROUPS OF SHIFTS" = SHIFT FAMILIES — 30 Nov 2026 3:24 PM | FILED (schedule admin 160) |
+| §612 |  | GO: BUILD SCHEDULE 160 HERE — 30 Nov 2026 3:24 PM | FILED (schedule admin 160) |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9804,3 +9813,30 @@ Session "Vacation Auction 29 Nov 2026 V2", with §601. Asked: a pasted name matc
 
 ## §603 — ONE NUMBER PER BUILD — 30 Nov 2026 1:18 PM
 Session "Vacation Auction 29 Nov 2026 V2". Claude had been naming schedule builds twice ("schedule build 1 = admin 158", "schedule build 2 (admin 159)"). **Verbatim:** *"Also stop giving two different build numbers for each build"* RULED (START-HERE rule 38): a schedule build is named by its admin page's build number only ("schedule 159"); no second count. The auction keeps its own single build number (e.g. "build 578"), with the page numbers it serves given only where a served-version check needs them.
+
+## §604 — SQ-8: STAFFING RULES PICKED OUT OF A PASTED DOCUMENT — THE STRICT PASTE, NOT AN AI — 30 Nov 2026 2:39 PM
+Session "Vacation Auction 30 Nov 2026 V1". His 2:32–2:33 PM question (SQ-8; his two pasted messages kept in the private `tests/docs/sq8-rules-from-message/MESSAGES.md`): can the schedule site make sense of rules from a staffing message and pick out the key items. Put to him: a paste box on the staffing page, built like schedule 159's shift paste — it reads head-counts ("D6 (x3)", "2 D10s"), group totals ("Supervising MDs: 2 D10s, 2 APs, 1 D6" → a quota) and shifts on named days, only for names matching shifts in the catalog; a preview of three lists (will add · set by hand · not used) and nothing saved until he presses save; jobs inside one shift and "about once a quarter" are listed for him to set by hand; room counts, case limits and who-calls-whom are not scheduling rules and are listed as not used. Advised against an AI inside the site (a paid service and a server; it can guess, and a wrong head-count is wrong information). **Verbatim, 2:39 PM:** *"Agree with all the above.  I will have better documents to paste into the field that will specify which days. If I have that, can the System figure it out?"* RULED: SQ-8 goes ahead as the strict paste; the days come from his documents. Plan not yet written; nothing built (§0 rule 2).
+
+## §605 — THE SHIFT PASTE MUST READ HIS CRNA TABLE AS COPIED; A SHIFT WITH NO DAYS GIVEN IS MON–FRI — 30 Nov 2026 3:15–3:16 PM
+Session "Vacation Auction 30 Nov 2026 V1". Owner-found (schedule 159, Shift Catalog → Paste a list of shifts): his CRNA table pasted as copied — all 23 lines rejected, "end time — Use a 24-hour time". **Verbatim:** *"ignore above.  this isn't working for me:"* · *"I need it to be able to pick up days from this paste:"* (the table, kept in `tests/docs/sched-build3/his-paste-2026-11-30.txt`) · *"If days not specified, should be M-F"*. Cause (Claude, run in the cloud on his exact text with admin 159's own functions): his document puts TWO tabs between the name and the hours (an empty column); the empty cell is read as a blank start (allowed), the range lands in the end column and is refused. With the empty column removed, 21 of 23 lines are read with their days. RULED: (1) the paste reads his table as copied; (2) a shift line with no day note gets a staffing rule of 1 person on weekdays (Mon–Fri); "(as needed)" still sets none (§600). Plan: `tests/docs/sched-build3/PLAN.md` (schedule 160); nothing built until his go.
+
+## §606 — A STAFFING RULE FOR CERTAIN WEEKS OF THE MONTH ("1ST AND 3RD TUESDAY") IS BUILT IN SCHEDULE 160 — 30 Nov 2026 3:17 PM
+Session "Vacation Auction 30 Nov 2026 V1", with §605. Put to him in the plan's Q2: OB-N8 "(every 1st/3rd Tuesday and every Thursday)" — Thursday now and the Tuesdays by hand, or the new rule kind in 160. **Verbatim:** *"I need it to be able learn rules such as 1st and 3rd day tuesday of each month as this list has"* · *"if i don't have section for rules like that, it needs to be built"*. RULED: schedule 160 adds the staffing rule "certain weeks of the month" (weekday(s) + which 1st–5th occurrences), in the shift's staffing box and read by the paste (plan item 6, `tests/docs/sched-build3/PLAN.md`).
+
+## §607 — SITE CODES IN SHIFT NAMES ("R" = RICHMOND), EDITABLE BY HIM — 30 Nov 2026 3:20 PM
+Session "Vacation Auction 30 Nov 2026 V1", with §605–§606. **Verbatim:** *"R in a shift means Richmond, but I want that to be a rule that is editable - meaning I can change the code letter(s) that define a site in a shift name"*. RULED: schedule 160 adds editable site codes (Shift Catalog page, a "Site codes" line; starting value Richmond = R); a pasted name starting with a code and a dash gets that site (plan item 7, `tests/docs/sched-build3/PLAN.md`). Open: Q3, what a name with no code gets (recommended Oakland).
+
+## §608 — "EVERY WEEKNIGHT" IS MON–FRI — 30 Nov 2026 3:21 PM
+Session "Vacation Auction 30 Nov 2026 V1", schedule 160's Q1 (CN "(every weeknight)"; recommended Mon–Fri, matching §605's default and the weekend C2PA note). **Verbatim:** *"agree with CN"*. RULED: the paste reads "weeknight(s)" as a Mon–Fri staffing rule.
+
+## §609 — CODES ALSO NAME SHIFT FAMILIES ("OB"); "NO CODE" IS A CHOICE HE SETS — OAKLAND FOR THIS SCHEDULE — 30 Nov 2026 3:21–3:22 PM
+Session "Vacation Auction 30 Nov 2026 V1", with §607. **Verbatim:** *"I also want codes to specify groups of shifts, start with OB for the OB Group"* · *"No code should also be a choice and specified"* · *"For this schedule, no code does = Oakland"*. RULED (schedule 160, plan item 7): the "Codes in shift names" card holds codes for sites AND shift families (starting Richmond = R, the OB family = OB), each row with a "No code →" choice he sets (sites: Oakland; families: "leave as is"). Read by the paste from the start of a name ("R-OB-D8" → both). Claude read "groups of shifts" as the Shift Families page (people groups are a different thing) — put to him for confirmation.
+
+## §610 — "DEFAULT SITE" — 30 Nov 2026 3:23 PM
+Session "Vacation Auction 30 Nov 2026 V1", with §609. **Verbatim:** *"No code lands in what i want to call default site, for this schedule that's oakland"*. RULED: the site row of the "Codes in shift names" card says "Default site: Oakland ▾"; a pasted name with no site code lands at the default site (schedule 160, plan item 7).
+
+## §611 — "CALL" IN A NAME → THE CALL FAMILY; CODES ARE WHOLE WORDS ANYWHERE IN A NAME; "GROUPS OF SHIFTS" = SHIFT FAMILIES — 30 Nov 2026 3:24 PM
+Session "Vacation Auction 30 Nov 2026 V1", with §609–§610. **Verbatim:** *"Call in name goes to call family"* · *"yes, shift families"* (confirming Claude's reading of §609's "groups of shifts"). RULED (schedule 160, plan item 7): the Call family's code starts as `Call`; a code counts as a whole word anywhere in a name (split at dashes, spaces, "+"), so "D8-Call" and "Call 2PA" go to the Call family; two family codes in one name → the first wins and the preview says so.
+
+## §612 — GO: BUILD SCHEDULE 160 HERE — 30 Nov 2026 3:24 PM
+Session "Vacation Auction 30 Nov 2026 V1". Plan complete (`tests/docs/sched-build3/PLAN.md`, §605–§611). **Verbatim:** *"families still good"* · *"go"*. RULED: schedule 160 built in this session.
