@@ -1,9 +1,9 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 30 Nov 2026 V1": schedules 161–162 released; the session closed.
+**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 30 Nov 2026 V2": schedules 163–164 released; rule 39 (a colour grid is always complete); the session closed.
 
-**LIVE, verified at the pushed commit, 30 Nov 2026: auction admin 458 · staff (index) 297 · mobile 19 · schedule admin 162 / staff 55** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 4:53 PM 30 Nov in his Chrome: auction at `5d8ec45` (all three 297 / 19 / 458, unchanged since build 578) / schedule `d36a241` (55 / 162); the last release: schedules 161 + 162 (the provisional mark removed; a paste makes a staffing rule only from a number of people) — by him with ▶ RELEASE, committed about 4:50 PM 30 Nov (schedule `d36a241`, tests `a53ee22`, hub `870210d`); his *"Pushed. Read above. Handoff."*.**
+**LIVE, verified at the pushed commit, 30 Nov 2026: auction admin 458 · staff (index) 297 · mobile 19 · schedule admin 164 / staff 56** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 8:20 PM 30 Nov in his Chrome: auction at `5d8ec45` (297 / 19 / 458, unchanged since build 578) / schedule `65da91d` (56 / 164); the last release: schedules 163 + 164 (staffing rules the only number; the 48 family colours) — by him with ▶ RELEASE, committed about 8:17 PM 30 Nov (schedule `65da91d`, tests `bef613c`, hub `d58cf87`); his *"pushed"*.**
 
 
 
@@ -159,6 +159,7 @@ What they share — why a change to one can break the other:
 
 37. **NEVER SHOW STAFF OLD INFORMATION AS IF IT WERE CURRENT — owner, 29 Nov 2026 9:56 PM (DECISIONS §588), verbatim:** *"I very much dislike users being shown bad information.  A loading or refreshing sign would always be better than bad information.  Especially when paired with a notification that the connection may be slow."* When a page cannot be sure what it shows is current (brought back after sleeping, connection lost or slow, first paint before the server answers), it shows a loading / refreshing sign — with the slow-connection notice when the wait is long — rather than the old picture. Not for ordinary seconds of delay while another person's bid travels (*"since then all sites would always be loading or refreshing"*): the rule is for large breaches of wrong data shown.
 38. **ONE NUMBER PER BUILD — owner, 30 Nov 2026 1:18 PM (DECISIONS §603), verbatim:** *"Also stop giving two different build numbers for each build"*. A schedule build is named by its admin page's number only ("schedule 159"); never a second count beside it.
+39. **A COLOUR GRID IS ALWAYS COMPLETE — owner, 30 Nov 2026 7:38 PM (DECISIONS §631), verbatim:** *"If the squares are in a grid, I want the grid to be complete"*. Any set of swatches laid out as a grid has no empty places; a set that cannot fill one is shown another way (the schedule's colour pickers are one ribbon that wraps freely, §632–§633).
 
 **The paperwork — at these moments, these files, EVERY time**
 
