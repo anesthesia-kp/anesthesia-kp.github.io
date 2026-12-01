@@ -1,9 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 30 Nov 2026 V3": build 579 released; the session closed.
+**LAST REVISED: 30 Nov 2026** — session "Vacation Auction 30 Nov 2026 V4": build 580 (the Stats page) filed, not yet pushed.
 
 **LIVE, verified at the pushed commit, 30 Nov 2026: auction admin 459 · staff (index) 298 · mobile 19 · schedule admin 164 / staff 56** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 10:46 PM 30 Nov in his Chrome: auction at `5366a7a` (298 / 19 / 459) / schedule `b9b3ee2` (56 / 164); the last release: build 579 (never an old picture; Capacity Adjustments; Rules 2.45, 2.46, 3.13, 7.16) — by him with ▶ RELEASE about 10:45 PM 30 Nov (auction `5366a7a`, tests `c44dbfb`, hub `d0efead`); his *"pushed"*.**
+
+**FILED, NOT YET PUSHED: build 580 — admin 460 (staff 298, mobile 19 unchanged), MD + CRNA + testing, pages only: the Stats page and Rules 2.47 (BUILD-LOG 580, DECISIONS §638). Goes with his next ▶ RELEASE; the LIVE line above does not cover it until then.**
 
 
 
