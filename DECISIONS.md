@@ -657,6 +657,7 @@
 | §640 |  | STATS, MORE CHANGES — 1 Dec 2026 2:20 PM |  |
 | §641 |  | THE SCHEDULE STAFF PAGE'S ☰ ON NARROW SCREENS (SQ-12): HIS FIVE CALLS — 1 Dec 2026 2:44 PM |  |
 | §642 |  | ENGINE "FORMULAS" (SQ-13): SAME DAY ONLY; WAIT FOR MANY EXAMPLES BEFORE DESIGNING — 1 Dec 2026 3:03 PM |  |
+| §643 |  | STATS: # OF FTE APPROVED ON WEEKS, SORTABLE — 1 Dec 2026 4:22 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9993,4 +9994,4 @@ Status: RULED — collecting examples.
 Session "Vacation Auction 1 Dec 2026 V1", at the hand-over, verbatim: *"before handoff, I want to add # of FTE  Apprioved to Weeks table and add that as a sortable option."*
 4:50 PM, verbatim: *"i see it just fits on my phone, gonna be tight.  can we have it scroll a little on the phone?  on my pohone, some column headings are already on 3 lines"* — on a phone the Weeks table scrolls sideways inside its box, normal spacing, no heading over 2 lines (plan amended).
 4:50 PM his *"maybe abbreviate headings?"*; put to him: short headings (Avg bid · People appr. · FTE appr. · Interested · Changes · Avail., recommended) or full ones; **his pick: the full headings** — Week · Date · Avg winning bid · # of People Approved · # of FTE Approved · # of People Interested · # of bid changes · Available — with the phone scroll above.
-Plan: `tests/docs/build583-fte-approved/PLAN.md` (admin 463). Status: GO — 4:53 PM, verbatim: *"go"*. Claude's reading: build HERE (he asked for it "before handoff").
+Plan: `tests/docs/build583-fte-approved/PLAN.md` (admin 463). Status: GO — 4:53 PM, verbatim: *"go"*. Claude's reading: build HERE (he asked for it "before handoff"). BUILT (blind review, fix round 1), FILED ~10:35 PM as build 583 (admin 463; BUILD-LOG 583), not pushed — his 10:31 PM release carried only the 582 / 165 records (the Mac was asleep when 583 was ready).
