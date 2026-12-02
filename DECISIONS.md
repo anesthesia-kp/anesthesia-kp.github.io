@@ -655,6 +655,8 @@
 | §638 |  | GO: BUILD THE STATS PAGE OVERNIGHT, DECIDING FROM HIS PAST RULINGS — 30 Nov 2026 10:50 PM |  |
 | §639 |  | STATS: ONE REPORT AT A TIME, HEADINGS STAY IN VIEW, WEEKS AND PEOPLE COLUMNS — 1 Dec 2026 6:40 AM |  |
 | §640 |  | STATS, MORE CHANGES — 1 Dec 2026 2:20 PM |  |
+| §641 |  | THE SCHEDULE STAFF PAGE'S ☰ ON NARROW SCREENS (SQ-12): HIS FIVE CALLS — 1 Dec 2026 2:44 PM |  |
+| §642 |  | ENGINE "FORMULAS" (SQ-13): SAME DAY ONLY; WAIT FOR MANY EXAMPLES BEFORE DESIGNING — 1 Dec 2026 3:03 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9970,3 +9972,19 @@ Session "Vacation Auction 30 Nov 2026 V4" (resumed). **Verbatim:** *"pushed.   w
 
 ## §640 — STATS, MORE CHANGES — 1 Dec 2026 2:20 PM
 **Verbatim:** *"pushed.  For people table: remove NP bids placed, it's not helpful.  Change weeks taken to weeks approved.  and also change to NP bids approved.  update bid numbers dropdown so that it adjust all approvals for end of closed phases or current. If reasonably easy, would be nice to add # of projection changes as a measure of activity on a week (also sort by this) For weeks table: Add sort by # approved and # interested.  By phase: Add Avg # bids approved."* RULED: People — the NP bids placed column removed; "Weeks taken" → "Weeks approved"; "NP weeks won" → "NP bids approved"; the phase dropdown sets every approval figure in the table (Current or as it stood at a closed phase's end), not only bid numbers left; Weeks — Sort by # of People Approved and by # of People Interested; an activity count per week if reasonably easy (sortable); By phase — an Avg # bids approved column. Build 582 (admin 462). **His answers, 2:2x PM (four chips):** the site keeps no history of projection changes (only the last 100 alerts), so the activity measure is **# of bid changes** (every bid placed, changed, lowered or taken off on the week, from the change log), sortable; By phase "Avg # bids approved" is **per person on the roster**; the "As of" choice sets **People and Weeks**; **build in the next session**. The complete plan: `tests/docs/build582-stats3/PLAN.md` (Claude's readings stated there: "As of: Current / End of Phase N" in the button row; Available as of a phase = today's capacity − the FTE approved by then; the By phase report not affected by As of).
+Status (1 Dec 2026 ~3:25 PM, V1): BUILT AND FILED as build 582 (admin 462; BUILD-LOG 582), not pushed — his next ▶ RELEASE.
+
+## §641 — THE SCHEDULE STAFF PAGE'S ☰ ON NARROW SCREENS (SQ-12): HIS FIVE CALLS — 1 Dec 2026 2:44 PM
+Session "Vacation Auction 1 Dec 2026 V1". His ask 2:26 PM, verbatim: *"I also want the mobile schedule user site updated to reflect other mobile sites with the drop down menu"* · *"use helpers"*. Read: `tests/docs/sq12-schedule-phone-menu/FINDINGS.md`; plan `PLAN.md` there; phone test page https://claude.ai/artifact/4Wc3xoW86VxW517evLWWY7 (sample data). His answer to the plan's three choices, 2:44 PM, verbatim: *"computers keep sidebar unless window too small.  I think it's that way now. vacation auction link should be removed.  Remove line that starts Anesthesia - .  Remove build # from displaying on both user and admin schedule sites.  Header scrolls away."*
+- **The ☰ shows only when the window is narrow** (the staff page's existing ≤ 700 px layout, which a small computer window also gets — true by the code today: the breakpoint is the window's width); a wider window keeps the sidebar.
+- **"Vacation Auction →" removed** from the schedule staff page (Claude's reading: removed outright, at every width — not moved into the ☰ list).
+- **The line "Anesthesia — call, shifts, days off & vacation" removed** (staff page header, `.sub`).
+- **The build number no longer shows on either schedule page** (staff `#buildStamp`, admin `#buildStamp`); `var BUILD` and `versions.json` stay — the version check and the live check read those.
+- **The header scrolls away** with the page (not sticky).
+Status: GO — 2:46 PM, verbatim: *"yes to 1/2"* (to: go on SQ-12, built here or next session; and republish the phone test page with his calls). Claude's reading: build HERE ("yes" picked no session; he asked for helpers this session), after the test page is republished. Plan: `tests/docs/sq12-schedule-phone-menu/PLAN.md`. BUILT AND FILED ~4:45 PM as schedule 165 (staff 57 / admin 165; schedule BUILD-LOG), not pushed.
+
+## §642 — ENGINE "FORMULAS" (SQ-13): SAME DAY ONLY; WAIT FOR MANY EXAMPLES BEFORE DESIGNING — 1 Dec 2026 3:03 PM
+Session "Vacation Auction 1 Dec 2026 V1". His examples so far: `tests/docs/sq13-engine-rules/EXAMPLES.md` (verbatim). Asked whether each rule holds on the same day only; his answer, verbatim: *"yes, same day only.  let's wait for lots of examples before designing because it will improve success."*
+- Every engine rule he has given holds within ONE day.
+- No design or plan until he has given many examples; each one is added to EXAMPLES.md word for word the turn he gives it. He will say when to design.
+Status: RULED — collecting examples.
