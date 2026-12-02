@@ -1,12 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 1 Dec 2026** — build 582 and schedule 165 FILED, not pushed.
+**LAST REVISED: 1 Dec 2026** — build 582 and schedule 165 released and verified live.
 
-**LIVE, verified at the pushed commit, 1 Dec 2026: auction admin 461 · staff (index) 298 · mobile 19 · schedule admin 164 / staff 56** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 2:22 PM 1 Dec in his Chrome: auction at `743aa1f` (298 / 19 / 461, and `b`) / schedule `b9b3ee2` (56 / 164); the last release: build 581 (Stats: one report at a time, headings in view, Weeks and People columns; Rules 2.47) — by him with ▶ RELEASE about 1:59 PM 1 Dec (auction `743aa1f`, tests `363f0c7`, hub `3280796`); his *"pushed."*.**
+**LIVE, verified at the pushed commit, 1 Dec 2026: auction admin 462 · staff (index) 298 · mobile 19 · schedule admin 165 / staff 57** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 4:19 PM 1 Dec in his Chrome: auction at `1cc978e` (298 / 19 / 462, and `b`) / schedule `92718aa` (57 / 165); the last release: build 582 (Stats: As of, # of bid changes, Avg # bids approved; Rules 2.47) and schedule 165 (the staff page's ☰ on narrow windows; build numbers off both schedule pages) — by him with ▶ RELEASE about 4:18 PM 1 Dec (auction `1cc978e`, schedule `92718aa`, tests `9410a92`, hub `993f893`); his *"pushed."*.**
 
 
-**FILED, NOT YET PUSHED: build 582 — auction admin 462 (Stats: As of, # of bid changes, Avg # bids approved; Rules 2.47), MD + CRNA + testing; filed ~3:25 PM 1 Dec 2026 (BUILD-LOG 582). Also schedule 165 — schedule staff 57 / admin 165 (the staff page's ☰ on narrow windows; build numbers off both pages), filed ~4:45 PM (schedule BUILD-LOG). Both go with his next ▶ RELEASE (auction, schedule, tests, hub).**
 
 
 
