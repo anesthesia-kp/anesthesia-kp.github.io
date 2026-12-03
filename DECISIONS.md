@@ -661,6 +661,10 @@
 | §644 |  | SHIFT CATALOG ELIGIBILITY: "ALL MDs" / "ALL CRNAs" IN "NAME A PERSON…" (SQ-14) — 2 Dec 2026 6:29 AM |  |
 | §645 |  | THE CALENDAR-LINK E-MAIL: A MAC SECTION AND "ON A COMPUTER, COPY THIS ADDRESS" — 2 Dec 2026 6:44 AM |  |
 | §646 |  | WEEK CAPACITY, TIDIED: THE TEST PAGE'S "NEW (1–5)" — 2 Dec 2026 1:01 PM |  |
+| §647 |  | SCHEDULE HOLIDAYS: ONLY EIGHT, OBSERVED DAY ONLY (SUPERSEDES §49 / §49a) — 3 Dec 2026 7:16 AM |  |
+| §648 |  | SCHEDULE ADMIN: SETUP ORDER, FILE SIZES, AN E-MAIL LOG; THE CALENDAR E-MAIL'S LINK — 3 Dec 2026 7:26–7:28 AM |  |
+| §649 |  | SCHEDULE E-MAIL: MANY KINDS LATER; ITS OWN E-MAIL ACCOUNT FILED FOR LATER — 3 Dec 2026 8:08 AM |  |
+| §650 |  | THE ORDER OF THE NEXT SESSIONS: DECIDE HERE, HAND OVER; A QUICK AUCTION UPDATE; HAND OVER; THEN THE SCHEDULE — 3 Dec 2026 8:24 AM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10020,3 +10024,38 @@ Session "Vacation Auction 1 Dec 2026 V2". His 7:04 AM ask (the page "has gotten 
 - NOT 6: the buttons keep their colours (Round down, Capacity Adjustments black; Apply to All Weeks as it is).
 - The ☰-over-content screenshot is set aside (his "ignore screenshot above").
 Status: RULED — plan filed (`tests/docs/week-capacity-tidy/PLAN.md`, build 585, admin 464); build here or next session is his pick. 1:04 PM, verbatim: *"Here"* — GO, building here. BUILT (blind review, fix round 1), FILED ~1:55 PM 2 Dec 2026 as build 585 (admin 464; BUILD-LOG 585); RELEASED by him ~6:18 PM 2 Dec at `d0a5c6d`.
+
+## §647 — SCHEDULE HOLIDAYS: ONLY EIGHT, OBSERVED DAY ONLY (SUPERSEDES §49 / §49a) — 3 Dec 2026 7:16 AM
+Session "Vacation Auction 2 Dec 2026 V2". His screenshot of the schedule admin's Holidays list (2026: Juneteenth, Independence Day Sat 07-04, Indigenous Peoples' Day and Veterans Day marked "you removed this"), verbatim: *"I want only the 8 holidays listed to auto-pupulate.  Always observed days only"*.
+- 1 The holidays filled in automatically are eight: New Year's Day, MLK Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas Day (Juneteenth, Indigenous Peoples' Day and Veterans Day are not filled in; they can still be added by hand).
+- 2 Each holiday counts on its observed day only: Saturday → the Friday before, Sunday → the Monday after, a weekday → that day. The real weekend date is not a holiday. (§49a's "both days" ends; New Year's Day on a Saturday still counts on 31 Dec of the year before.)
+Status: RULED — plan put to him (schedule 167, `tests/docs/sched167-holidays/PLAN.md`). 8:22 AM, of the card text in the plan, verbatim: *"approved"* — WORDING APPROVED; here or next session still his pick.
+
+## §648 — SCHEDULE ADMIN: SETUP ORDER, FILE SIZES, AN E-MAIL LOG; THE CALENDAR E-MAIL'S LINK — 3 Dec 2026 7:26–7:28 AM
+Session "Vacation Auction 2 Dec 2026 V2". His words, verbatim (7:26 AM): *"fix the order of items so it makes more sense - users first, then shifts, then groupsd, then rules/quotas, then request types, then reset.  this order make sense?  Should quotas and rules be combined?  do youhave enough examples to update the rules options?  Add a file sizes item like the auction has.  I think this is more at risk for filling because it doesn't necessarily reset each year.  Maybe each audit log and other items that could fill should be contained within a single year?  I also want an e-mail log added to the site in Records."* · (7:28 AM) *"the link at the bottom of the scheduling e-mail needs to be for the schedule, not vacation"*.
+- 1 ASKED: the Setup menu reordered — users, shifts, groups, rules/quotas, request types, reset. (Read: Shift Eligibility names groups, so Groups must come before it — put to him.)
+- 2 ASKED: a File Sizes item on the schedule admin, like the auction's (Settings → File Sizes, build 573).
+- 3 ASKED: an E-mail Log in the schedule admin's Records.
+- 4 ASKED: the link at the foot of the schedule's calendar-link e-mail goes to the schedule, not the auction. 8:22 AM, verbatim: *"e-mail footer filed as todo for schedule for later"* — TABLED BY HIM (TODO's tabled list; the plan put: the template's two footer lines become fill-ins, auction e-mails keep today's words).
+- 5 HIS QUESTIONS (answered in the chat, not ruled): combine Quotas and Rules? enough SQ-13 examples (§642) to update the rules options? keep the audit log and other growing records to one year each?
+His picks, 8:26 AM (question buttons):
+- M1 "Groups before Eligibility": the Setup menu reads Users · Shift Catalog · Shift Families · Groups · Shift Eligibility · Quotas · Rules · Request Types · Reset Schedule.
+- Q1 "Keep two pages": Quotas and Rules stay separate; the engine's day rules (pairs, sums such as OB hours add to 24) join Quotas when the engine is designed.
+- F1 "No yearly split": File Sizes (in Records) shows how full each document is and warns when one nears full, like the auction's; records keep all years.
+- E1 "Schedule admin reads its e-mails": a Firestore rules change lets the schedule admin read the schedule's own e-mails in the shared outbox (his specific go for that rules change, §92); the E-mail Log (in Records) lists every schedule e-mail of any kind (§649): who, when, address, sent or failed.
+Status: RULED (1–3, 5 answered); 4 TABLED. Built in the schedule session after next (§650).
+
+## §649 — SCHEDULE E-MAIL: MANY KINDS LATER; ITS OWN E-MAIL ACCOUNT FILED FOR LATER — 3 Dec 2026 8:08 AM
+Session "Vacation Auction 2 Dec 2026 V2". His words, verbatim: *"there will be many more e-mail types the schedule sends eventually.  eventually, i will need a separate e-mail account for scheduling, so file that one for later."*
+- 1 The schedule will send many kinds of e-mail in time: the E-mail Log (§648 3) and the e-mail footer (§648 4) are planned for every kind, not only the calendar link.
+- 2 A separate e-mail account for the schedule: TABLED BY HIM for later (TODO's tabled list); not surfaced until he asks.
+Same message: more SQ-13 examples (call credit, FTE share, sites, days of the week, the calendar year, editable rules, admin override, call stats by engine vs admin), filed word for word in `tests/docs/sq13-engine-rules/EXAMPLES.md` (§642).
+Status: RULED (1); TABLED (2).
+
+## §650 — THE ORDER OF THE NEXT SESSIONS: DECIDE HERE, HAND OVER; A QUICK AUCTION UPDATE; HAND OVER; THEN THE SCHEDULE — 3 Dec 2026 8:24 AM
+Session "Vacation Auction 2 Dec 2026 V2". His words, verbatim: *"File all the above in todo, not building here.  I want to do menu order, file sizes, e-mail log in next session with engine updating and rules/quotas if it fits.  when decisions for these are done, I want to handoff, then work on a quick auction update first, then handoff again and do schedule."*
+- 1 Nothing is built in this session. Every item above is in TODO §1.
+- 2 This session: the decisions for menu order, File Sizes and the E-mail Log (and rules/quotas); then the hand-over.
+- 3 The next session: a quick auction update (his, to be named then); then a hand-over.
+- 4 The session after: the schedule — menu order, File Sizes, E-mail Log, schedule 167 (holidays, §647), engine updating (SQ-13, `tests/docs/sq13-engine-rules/EXAMPLES.md`) and rules/quotas if it fits.
+Status: RULED.
