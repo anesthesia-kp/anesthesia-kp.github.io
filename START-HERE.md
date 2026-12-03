@@ -1,11 +1,9 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 2 Dec 2026** — builds 584 (calendar e-mail: Mac steps) and 585 (Week Capacity tidied, admin 464) and schedule 166 (All MDs / All CRNAs) FILED, not pushed; 583 and schedule 165 live.
+**LAST REVISED: 2 Dec 2026** — builds 584 (calendar e-mail: Mac steps), 585 (Week Capacity tidied) and schedule 166 (All MDs / All CRNAs) released; admin 464 and schedule 166 live.
 
-**LIVE, verified at the pushed commit, 1 Dec 2026: auction admin 463 · staff (index) 298 · mobile 19 · schedule admin 165 / staff 57** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 10:37 PM 1 Dec in his Chrome: auction at `2a70d8d` (298 / 19 / 463, and `b`) / schedule `753274b` (57 / 165); the last release: build 583 (Stats → Weeks: # of FTE Approved, sortable) — by him with ▶ RELEASE about 10:34 PM 1 Dec (auction `2a70d8d`, tests `c60dabe`, hub `75b67b8`).**
-
-
+**LIVE, verified at the pushed commit, 2 Dec 2026: auction admin 464 · staff (index) 298 · mobile 19 · schedule admin 166 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 6:31 PM 2 Dec in his Chrome: auction at `d0a5c6d` (298 / 19 / 464, and `b`) / schedule `95ca774` (58 / 166); the last release: build 585 (Week Capacity tidied; Rules 2.35), build 584 (the calendar-link e-mail's Mac steps, mail server) and schedule 166 (Shift Eligibility: All MDs / All CRNAs) — by him with ▶ RELEASE about 6:18 PM 2 Dec (auction `d0a5c6d`, schedule `95ca774`, tests `06773e2`, hub `0f761d6`); his *"pushed."*.**
 
 
 
@@ -36,7 +34,7 @@
 
 
 
-**FILED, NOT YET PUSHED: build 585 — auction admin 464 (Week Capacity tidied, DECISIONS §646; MD + CRNA + testing; BUILD-LOG 585); schedule 166 — admin 166 / staff 58 (Shift Eligibility: All MDs / All CRNAs, DECISIONS §644) and build 584 — the mail server only (the calendar-link e-mail's Mac steps, §645); filed 2 Dec 2026 (schedule BUILD-LOG 166, BUILD-LOG 584). Go with his next ▶ RELEASE (schedule, tests, auction, hub); the release deploys the mail server to all three projects.**
+
 
 **📥 THIS FILE IS READ FROM THE DISK — NEVER PASTED, AND NO LONGER SENT TO THE OUTPUTS COLUMN (§280, 15 Oct 2026, replacing §212; his *"yes stop that"*).** Every session opens on the short fixed message in `SESSION-START.md`, which sends Claude here. **At the hand-over (the closing checklist) — and ONLY then, never mid-session — that short message goes IN THE CHAT, in its own copy-box** (§458: commit lines no longer go in the chat) (owner, 15 Oct 2026: *"I also want you to always present the new, shortened start here message with the commit lines within the chat so it's easy to copy and start the next session.  Ensure that's remembered."* — narrowed 12:01 PM: *"next session start message should only be displayed when handoff routine is performed."*). Copy it from the file, never retype it. If a whole copy of this file is pasted anyway, the disk copy still governs (rule 13).
 
