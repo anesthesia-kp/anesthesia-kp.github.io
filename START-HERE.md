@@ -1,11 +1,9 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 3 Dec 2026** — build 586 (cumulative NP caps: staff 299 / admin 465 + one rules line) FILED, not pushed; 584, 585 and schedule 166 live.
+**LAST REVISED: 3 Dec 2026** — build 586 (cumulative NP caps) released; staff 299 / admin 465 live; build 587 (the caps builder between phases) filed.
 
-**LIVE, verified at the pushed commit, 2 Dec 2026: auction admin 464 · staff (index) 298 · mobile 19 · schedule admin 166 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 6:31 PM 2 Dec in his Chrome: auction at `d0a5c6d` (298 / 19 / 464, and `b`) / schedule `95ca774` (58 / 166); the last release: build 585 (Week Capacity tidied; Rules 2.35), build 584 (the calendar-link e-mail's Mac steps, mail server) and schedule 166 (Shift Eligibility: All MDs / All CRNAs) — by him with ▶ RELEASE about 6:18 PM 2 Dec (auction `d0a5c6d`, schedule `95ca774`, tests `06773e2`, hub `0f761d6`); his *"pushed."*.**
-
-
+**LIVE, verified at the pushed commit, 3 Dec 2026: auction admin 465 · staff (index) 299 · mobile 19 · schedule admin 166 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 11:10 AM 3 Dec in his Chrome: auction at `941e0b2` (299 / 19 / 465, and `b`) / schedule `babe50a` (58 / 166); the last release: build 586 (Cumulative NP Caps, with amendments B and C; one firestore.rules line — maxNpCumulative frozen) — by him with ▶ RELEASE about 11:04 AM 3 Dec (auction `941e0b2`, tests `4c1d012`, hub `e5afd25`); his *"pushed."*.**
 
 
 
@@ -36,9 +34,10 @@
 
 
 
-**FILED, NOT YET PUSHED: build 586 — auction staff 299 / admin 465 (Cumulative NP Caps, DECISIONS §651; MD + CRNA + testing; BUILD-LOG 586) and one firestore.rules line (maxNpCumulative frozen); filed 3 Dec 2026. Goes with his next ▶ RELEASE (auction, tests, hub); the release publishes the rules to all three projects first.**
+
 
 **📥 THIS FILE IS READ FROM THE DISK — NEVER PASTED, AND NO LONGER SENT TO THE OUTPUTS COLUMN (§280, 15 Oct 2026, replacing §212; his *"yes stop that"*).** Every session opens on the short fixed message in `SESSION-START.md`, which sends Claude here. **At the hand-over (the closing checklist) — and ONLY then, never mid-session — that short message goes IN THE CHAT, in its own copy-box** (§458: commit lines no longer go in the chat) (owner, 15 Oct 2026: *"I also want you to always present the new, shortened start here message with the commit lines within the chat so it's easy to copy and start the next session.  Ensure that's remembered."* — narrowed 12:01 PM: *"next session start message should only be displayed when handoff routine is performed."*). Copy it from the file, never retype it. If a whole copy of this file is pasted anyway, the disk copy still governs (rule 13).
+**FILED, NOT YET PUSHED: build 587 — auction staff 300 / admin 466 (the caps builder between phases, both caps: a phase that ran with no limit no longer blocks later caps, none lower than the most anyone has won; DECISIONS §651 items 14–15; MD + CRNA + testing; BUILD-LOG 587; pages only, no rules change); filed 3 Dec 2026. Goes with his next ▶ RELEASE (auction, tests, hub).**
 
 
 
