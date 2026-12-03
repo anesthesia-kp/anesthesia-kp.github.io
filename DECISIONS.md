@@ -658,6 +658,9 @@
 | §641 |  | THE SCHEDULE STAFF PAGE'S ☰ ON NARROW SCREENS (SQ-12): HIS FIVE CALLS — 1 Dec 2026 2:44 PM |  |
 | §642 |  | ENGINE "FORMULAS" (SQ-13): SAME DAY ONLY; WAIT FOR MANY EXAMPLES BEFORE DESIGNING — 1 Dec 2026 3:03 PM |  |
 | §643 |  | STATS: # OF FTE APPROVED ON WEEKS, SORTABLE — 1 Dec 2026 4:22 PM |  |
+| §644 |  | SHIFT CATALOG ELIGIBILITY: "ALL MDs" / "ALL CRNAs" IN "NAME A PERSON…" (SQ-14) — 2 Dec 2026 6:29 AM |  |
+| §645 |  | THE CALENDAR-LINK E-MAIL: A MAC SECTION AND "ON A COMPUTER, COPY THIS ADDRESS" — 2 Dec 2026 6:44 AM |  |
+| §646 |  | WEEK CAPACITY, TIDIED: THE TEST PAGE'S "NEW (1–5)" — 2 Dec 2026 1:01 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -9994,4 +9997,26 @@ Status: RULED — collecting examples.
 Session "Vacation Auction 1 Dec 2026 V1", at the hand-over, verbatim: *"before handoff, I want to add # of FTE  Apprioved to Weeks table and add that as a sortable option."*
 4:50 PM, verbatim: *"i see it just fits on my phone, gonna be tight.  can we have it scroll a little on the phone?  on my pohone, some column headings are already on 3 lines"* — on a phone the Weeks table scrolls sideways inside its box, normal spacing, no heading over 2 lines (plan amended).
 4:50 PM his *"maybe abbreviate headings?"*; put to him: short headings (Avg bid · People appr. · FTE appr. · Interested · Changes · Avail., recommended) or full ones; **his pick: the full headings** — Week · Date · Avg winning bid · # of People Approved · # of FTE Approved · # of People Interested · # of bid changes · Available — with the phone scroll above.
-Plan: `tests/docs/build583-fte-approved/PLAN.md` (admin 463). Status: GO — 4:53 PM, verbatim: *"go"*. Claude's reading: build HERE (he asked for it "before handoff"). BUILT (blind review, fix round 1), FILED ~10:35 PM as build 583 (admin 463; BUILD-LOG 583), not pushed — his 10:31 PM release carried only the 582 / 165 records (the Mac was asleep when 583 was ready).
+Plan: `tests/docs/build583-fte-approved/PLAN.md` (admin 463). Status: GO — 4:53 PM, verbatim: *"go"*. Claude's reading: build HERE (he asked for it "before handoff"). BUILT (blind review, fix round 1), FILED ~10:35 PM as build 583 (admin 463; BUILD-LOG 583); his 10:31 PM release carried only the 582 / 165 records (the Mac was asleep when 583 was ready); RELEASED by him ~10:34 PM at `2a70d8d`.
+
+## §644 — SHIFT CATALOG ELIGIBILITY: "ALL MDs" / "ALL CRNAs" IN "NAME A PERSON…" (SQ-14) — 2 Dec 2026 6:29 AM
+Session "Vacation Auction 1 Dec 2026 V2". Put to him 1 Dec 2026 (V1, his 2:50 PM ask, `TODO.md` SQ-14): "All MDs" / "All CRNAs" at the top of a shift's "name a person…" list, with Allow / Block, stored as ONE rule (so a person added later is counted), a person's own allow / block still deciding over it. His answer, verbatim: *"yes to 14."*
+Status: GO on the design — the plan comes next (START-HERE §0: the plan is put to him before anything is built; rule 25: then build here or next session).
+6:44 AM, verbatim: *"works.  go on both"* — Claude's reading: GO to plan AND build SQ-14 here (plan filed first; a genuine open question stops the build and goes to him). Plan: `tests/docs/sq14-all-mds-crnas/PLAN.md`. BUILT (blind review, fix round 1), FILED ~7:40 AM 2 Dec 2026 as schedule 166 (admin 166 / staff 58; schedule BUILD-LOG), not pushed.
+
+## §645 — THE CALENDAR-LINK E-MAIL: A MAC SECTION AND "ON A COMPUTER, COPY THIS ADDRESS" — 2 Dec 2026 6:44 AM
+Session "Vacation Auction 1 Dec 2026 V2". His recheck of the parked e-mail (§141): he e-mailed his own link; Chrome on his Mac met the e-mail's `webcal://` link as an insecure download. His ask 6:36 AM, verbatim: *"You can update calendar feed so it works on computers?"* — the feed itself works anywhere (read 200 in his Chrome); the fix is the e-mail's words. Put to him: under YOUR LINK, "On an iPhone, tap:" before the webcal link; "On a computer, or if tapping does not open your calendar, copy this address instead:" before the https address; a new section before ANDROID — "MAC / 1. Open the Calendar app and choose File > New Calendar Subscription. / 2. Paste the address and click Subscribe, then OK." Everything else unchanged. He tried the Mac steps on his own Mac first (§139: instructions verified on a real device), then, verbatim: *"works.  go on both"*.
+- The one copy of the text: `tests/server/mail/lib/mail-core.js` `feedMailBody` (+ `tests/server/test/fixtures/SHAPES.md`). It reaches the three mail servers with his next ▶ RELEASE.
+- Claude's reading: no testing-site round first (only the words change; Claude's recommendation, not contradicted).
+Status: GO — BUILT, FILED ~7:05 AM 2 Dec 2026 as build 584 (mail server only; BUILD-LOG 584), not pushed.
+
+## §646 — WEEK CAPACITY, TIDIED: THE TEST PAGE'S "NEW (1–5)" — 2 Dec 2026 1:01 PM
+Session "Vacation Auction 1 Dec 2026 V2". His 7:04 AM ask (the page "has gotten a bit messy and chaotic. Not just on the phone, on the computer too"); ideas put to him; 7:34 AM *"Test page please"* → https://claude.ai/artifact/K1QvmKGtfC7Gy4h3o3AnsU (Today / New (1–5) / New + 6). His pick, verbatim: *"I want new 1-5.  Ignore screenshot above since this fixes it."* (the screenshot: the real page's table running off the right edge on his phone).
+- 1 Two labelled groups: **Capacity** (Set All · Round down capacity · Capacity Adjustments) and **Smart Lock Control** (the global box · Apply to All Weeks · Use lowest FTE; the explanation under a "What is this?" link inside it).
+- 2 Both groups folded (closed) when the page opens; the table right under them.
+- 3 The three Set All rows become one: a number box, a Standard / Summer / High-Demand picker, one Set All button.
+- 4 The green "✓ Every week has an admin-saved capacity." line is not shown; the warning line shows when a week has no saved capacity.
+- 5 On a phone the table fits with no sideways scroll: the week on two lines ("Wk 1" over "Sun Jan 3"), no date range, the headings wrap, the inputs narrower.
+- NOT 6: the buttons keep their colours (Round down, Capacity Adjustments black; Apply to All Weeks as it is).
+- The ☰-over-content screenshot is set aside (his "ignore screenshot above").
+Status: RULED — plan filed (`tests/docs/week-capacity-tidy/PLAN.md`, build 585, admin 464); build here or next session is his pick. 1:04 PM, verbatim: *"Here"* — GO, building here. BUILT (blind review, fix round 1), FILED ~1:55 PM 2 Dec 2026 as build 585 (admin 464; BUILD-LOG 585), not pushed.
