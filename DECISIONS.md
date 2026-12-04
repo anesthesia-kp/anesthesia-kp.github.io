@@ -675,8 +675,8 @@
 | §658 |  | THE NEXT SESSION'S FIVE ITEMS, ALL OF THEM, WITH HELPERS — 3 Dec 2026 5:44 PM |  |
 | §659 |  | THE FULL DECKS: SIX WORDING LINES — 3 Dec 2026 10:45 PM |  |
 | §660 |  | SESSION NAMING STEP LEFT AS IS — 3 Dec 2026 11:16 PM | DECLINED |
-| §661 |  | THE ENGINE (SQ-13 PHASE 1): DESIGN AND BUILD OVERNIGHT — 3 Dec 2026 11:17 PM | BUILT |
-| §662 |  | ENGINE MORNING CHOICES E1–E5 — 4 Dec 2026 7:53 AM | BUILT |
+| §661 |  | THE ENGINE (SQ-13 PHASE 1): DESIGN AND BUILD OVERNIGHT — 3 Dec 2026 11:17 PM | LIVE |
+| §662 |  | ENGINE MORNING CHOICES E1–E5 — 4 Dec 2026 7:53 AM | LIVE |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10180,7 +10180,8 @@ Session "Vacation Auction 3 Dec 2026 V5". His words, verbatim: *"proceed with de
 - 4 **Built and FILED ~6:00 AM 4 Dec 2026 (Claude, overnight): schedule 170, 171, 172 (admin 172 / staff 58), pages only, no `firestore.rules` change** — plan `tests/docs/sq13-engine-rules/PHASE1-PLAN.md`, checkpoint `CHECKPOINT.md`, schedule BUILD-LOG 170–172. 170: day rules stored (`dailysched/dayRules`) and written in an editor on the Quotas page, Check and save. 171: the engine's day solver (sets — usual first, then the others; none fully staffable → none placed, listed (§655 EA/EB) —, counts, hours as a check and a limit, back-up within the day), the Engine panel's lists, part 2 of Check and save; with no day rules a month's plan equals admin 169's (200 of 200). 172: day-rule warnings in the cell editor and approvals; a shift taken off by hand is remembered on the month (`rm`) and the engine plans that many fewer (never puts it back); lists grouped by rule; Requests not given. Two blind reviews (`review1/`, `review2/FINDINGS.md`) and their fix rounds; final batch on the filed bytes: 42 schedule suites, isolation, auction test-delta-fixes and test-547 — all exit 0. A month of his size ~2–4 s.
 - 5 Claude's calls, said in the plan or reports: day rules in their own document (not in `quotas`); a rule-less day runs today's fill unchanged; an hours rule never adds shifts; the Engine lists grouped by rule; a request not honoured is listed; fix round 2's outright block on a removed shift withdrawn (it broke "one fewer").
 - 6 Put to him on the review page "Engine — morning choices" (https://claude.ai/artifact/VsiFVuEw2ZEUzspuSoWmZT; `tests/docs/sq13-engine-rules/review-page/index.html`), each built the recommended way meanwhile: E1 OB hours "at least 24" (his OB times overlap: 25½ / 25 h a full day) · E2 Off refills the shift · E3 Check and save part 2 short form · E4 the engine tries again with the other call set (~1 s more a month) · E5 after a hand removal, leave the day listed rather than try another set. A preview with pretend data and his real shift list: https://claude.ai/artifact/9LDFWjydr2UwcxrAX6QnSp.
-Status: GO.
+- Released with 173 ~9:34 AM 4 Dec 2026 at schedule `c8a2f6f` (§662).
+Status: LIVE.
 
 ## §662 — ENGINE MORNING CHOICES E1–E5 — 4 Dec 2026 7:53 AM
 Session "Vacation Auction 3 Dec 2026 V5". Review page "Engine — morning choices" (`tests/docs/sq13-engine-rules/review-page/index.html`, §661 item 6). His answers, verbatim: *"Engine choices: E1 Other: All CRNA shifts include 15 minutes before and after their clinical hours that are part of the shift, but not included in the 24 hours.  Hours must total exactly 24. · E2 "The shift stays empty until you fill it" (note: Ideally, there would be a way for the engine to make suggestions about people to manually assign.) · E3 Other: I don't understand · E4 "Try again with the other call set (a month takes about 2–3 s)" · E5 "Leave the day for you, listed""*
@@ -10191,4 +10192,5 @@ Session "Vacation Auction 3 Dec 2026 V5". Review page "Engine — morning choice
 - E5 RULED: as built (after a hand removal the day is left for him, listed).
 - **~7:58 AM, his picks (question buttons):** E3 asked again (Check and save works out the month with and without the rule; short form = only the rule's own days plus "Other changes: N other days", long form = every changed day, knock-ons included) — **"Every changed day, knock-ons included"**: E3 RULED, the long form. Schedule 173 (E1, E2, E3 on top of 172) — **"Build 173 here"**: GO, built this session; plan `tests/docs/sq13-engine-rules/b173/PLAN.md`.
 - Built and FILED ~9:04 AM as schedule 173 (admin 173 / staff 58; `tests/docs/sq13-engine-rules/b173/REPORT-173.md`; BUILD-LOG 173). Claude's reading of E2 in the build: the cell editor's Off takes no shifts off in this page (its box already says so), so Off remembers nothing; the four approvals that take shifts off (day off, off / absence, avoid, no-call) do. A blind review of 172 → 173: its fixes in, three small points filed in TODO for later.
-Status: RULED (E1–E5); schedule 173 BUILT, not yet released.
+- **9:36 AM, his, verbatim:** *"pushed.  handoff."* — schedule 170–173 RELEASED at `c8a2f6f` (tests `95a66f2`, hub `5ebc974`); served 58 / 173 read ~9:50 AM.
+Status: RULED (E1–E5); schedule 170–173 RELEASED 4 Dec 2026 ~9:34 AM.
