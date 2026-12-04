@@ -1,11 +1,9 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 4 Dec 2026** — build 589 filed (split weeks only while bidding is open, §663).
+**LAST REVISED: 4 Dec 2026** — build 589 released (split weeks only while bidding is open, §663).
 
-**LIVE, verified at the pushed commit, 4 Dec 2026: auction admin 467 · staff (index) 301 · mobile 19 · schedule admin 173 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 9:50 AM 4 Dec by web fetch (his Chrome was not connected): auction at `d80ff05` (301 / 19 / 467) / schedule `c8a2f6f` (58 / 173); the last release: schedule 170–173 (SQ-13 engine phase 1 — day rules on the Quotas page, the engine's day solver, warnings and taken-off-stays-empty — and his choices E1–E5; schedule pages only) — by him with ▶ RELEASE about 9:34 AM 4 Dec (schedule `c8a2f6f`, tests `95a66f2`, hub `5ebc974`; auction unchanged `d80ff05`); his *"pushed"*.**
-
-**FILED, NOT YET PUSHED: build 589 — auction staff 302 / admin 468 (split weeks only while bidding is open; a locked week never offered, ticked or opened; Rules 6.32 — §663), MD, CRNA and testing pages; waits for his ▶ RELEASE.**
+**LIVE, verified at the pushed commit, 4 Dec 2026: auction admin 468 · staff (index) 302 · mobile 19 · schedule admin 173 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 10:43 AM 4 Dec in his Chrome: auction at `fd5fe05` (302 / 19 / 468) / schedule `6848c24` (58 / 173); the last release: build 589 (split weeks only while bidding is open; a locked week never offered, ticked or opened; Rules 6.32 — §663; pages only) — by him with ▶ RELEASE about 10:41 AM 4 Dec (auction `fd5fe05`, tests `3ec6b47`, hub `5d2ccc9`); his *"pushed"*.**
 
 
 
