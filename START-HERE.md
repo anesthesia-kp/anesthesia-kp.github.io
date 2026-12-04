@@ -1,11 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 3 Dec 2026** — schedule 167–169 filed (holidays; Setup order + File Sizes; E-mail Log + one `firestore.rules` rule), not yet pushed.
+**LAST REVISED: 3 Dec 2026** — build 588 filed (the ☰ Auction Slide Deck item); its line added under LIVE.
 
-**LIVE, verified at the pushed commit, 3 Dec 2026: auction admin 466 · staff (index) 300 · mobile 19 · schedule admin 166 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 12:55 PM 3 Dec in his Chrome: auction at `3d15e63` (300 / 19 / 466, and `b`) / schedule `babe50a` (58 / 166); the last release: build 587 (the caps builder between phases, both caps; pages only) — by him with ▶ RELEASE about 12:50 PM 3 Dec (auction `3d15e63`, tests `034dedc`, hub `24f0094`); his *"pushed."*.**
+**LIVE, verified at the pushed commit, 3 Dec 2026: auction admin 466 · staff (index) 300 · mobile 19 · schedule admin 169 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 5:43 PM 3 Dec in his Chrome: auction at `9864ab1` (300 / 19 / 466, and `b`) / schedule `d23a6e8` (58 / 169); the last release: schedule 167–169 and one `firestore.rules` rule (the schedule admin reads its own e-mails, §652 3a) — by him with ▶ RELEASE about 5:38 PM 3 Dec (auction `9864ab1`, schedule `d23a6e8`, tests `f5c4014`, hub `da79b02`); his *"pushed"*.**
 
-**FILED, NOT YET PUSHED: schedule admin 167, 168, 169 (staff 58 unchanged; schedule `versions.json` admin 169) and the auction repo's `firestore.rules` (one rule: the schedule admin reads its own e-mails, §652 3a) — with his next ▶ RELEASE (RA-2 runs in it).**
+**FILED, NOT YET PUSHED: auction staff 301 / admin 467 (build 588, mobile 19 unchanged; pages only, all three sites) — goes with his next ▶ RELEASE.**
 
 
 

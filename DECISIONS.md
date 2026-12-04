@@ -672,6 +672,8 @@
 | §655 |  | SESSION V3 REVIEW PAGE: THE SHORT DECKS, THE WALKTHROUGH IN THE MENU, ENGINE PHASE 1, TWO WORDING LINES — 3 Dec 2026 2:50 PM |  |
 | §656 |  | THE NEXT SESSIONS: HAND OVER AFTER THE SHORT DECKS; THEN THE MENU DECK, "TIED", ADMIN RULES, THE FULL DECKS, OLD SUITES; THE ENGINE AFTER — 3 Dec 2026 4:57–4:58 PM |  |
 | §657 |  | EXAMPLE USERS: AARON FRANKEL AND VACATION GODDESS — 3 Dec 2026 5:30 PM |  |
+| §658 |  | THE NEXT SESSION'S FIVE ITEMS, ALL OF THEM, WITH HELPERS — 3 Dec 2026 5:44 PM |  |
+| §659 |  | THE FULL DECKS: SIX WORDING LINES — 3 Dec 2026 10:45 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10094,7 +10096,8 @@ Session "Vacation Auction 3 Dec 2026 V3". His words, verbatim (1:01 PM, after th
 - 2 SQ-13 engine updating and rules/quotas: "all of the above" read as his word to start designing (§642 waited for it). A design is drafted from `tests/docs/sq13-engine-rules/EXAMPLES.md` and put to him; nothing of the engine is built without his go on that design.
 - 3 No change to anything the auction serves. The E-mail Log (§648 E1) needs one rule in `firestore.rules`, which lives in the auction repo and goes out with ▶ RELEASE to all three projects — put to him whether that one rule is allowed or the E-mail Log waits.
 - 3a **1:08 PM, his pick (question buttons): "Add the rule, build the Log"** — the one `firestore.rules` rule (the schedule admin reads the schedule's own e-mails) is allowed; no auction page changes. Built as schedule 169 after 168 (same page). RA-2 is his to run before the release, as for any rules change.
-Status: GO (1, 3); design to be put to him (2).
+- **5:41 PM, his, verbatim:** *"pushed"* — schedule 167–169 and the rule RELEASED (schedule `d23a6e8`, auction `9864ab1`, tests `f5c4014`, hub `da79b02`); read 58 / 169 and 300 / 19 / 466 in his Chrome.
+Status: RELEASED (1, 3); design answered (§653).
 
 ## §653 — THE ENGINE DESIGN (SQ-13): HIS FOUR PICKS — 3 Dec 2026 ~2:15 PM
 Session "Vacation Auction 3 Dec 2026 V3". The design draft `tests/docs/sq13-engine-rules/DESIGN.md` (sent to him as a file) and its four questions, put by question buttons; his picks:
@@ -10146,4 +10149,17 @@ Session "Vacation Auction 3 Dec 2026 V3". His words, verbatim (of the "Intereste
 - 1 The short decks' split-interest screenshot lists Aaron Frankel and Vacation Goddess.
 - 2 Standing: any example user in a deck, screenshot, test page or review page is Aaron Frankel and/or Vacation Goddess (initials AF, VG), not invented names.
 - 3 **5:35 PM, his, verbatim:** *"also don't use generic names in my ppts again"* — no invented or generic names in his decks, ever: example users are Aaron Frankel and Vacation Goddess.
+Status: RULED.
+
+## §658 — THE NEXT SESSION'S FIVE ITEMS, ALL OF THEM, WITH HELPERS — 3 Dec 2026 5:44 PM
+Session "Vacation Auction 3 Dec 2026 V4". His words, verbatim: *"Use helpers: do all these"* — to the five items of §656 item 2: *"the "Auction Slide Deck" menu item, its Settings link and the menu copies · removing "Tied" from the staff page's Strict line · fixing the admin Rules text 5.9 / 5.10 · updating the three full walkthrough decks · re-aiming the old suites that have been red since builds 585–587"*.
+- 1 GO on all five, this session, with helpers. The auction part is build 588 (staff 301 / admin 467, pages only, all three sites): the menu item and Settings card as §655 M2–M8, "Tied" off the Strict line (§655), 5.10's wording made true. Plan: `tests/docs/build588-deck-menu/PLAN.md` (the admin card wording and Rules items 2.49 / 7.17 listed there, rule 24).
+- 2 The three full decks and the menu copies (tests repo), checked against the site as built in 588; the old red suites re-aimed.
+Status: RULED.
+
+## §659 — THE FULL DECKS: SIX WORDING LINES — 3 Dec 2026 10:45 PM
+Session "Vacation Auction 3 Dec 2026 V4". Review page "Deck wording choices" (`tests/docs/build588-deck-menu/review/index.html`). His answers, verbatim: *"Deck wording review: N1 "Each phase closes when the timer runs out." · N2 "Weeks won earlier and bids this phase both count toward your cap" · N3 "Alerts and results all come from this address." · N4 "Once 12 hours remain, a bid or change that alters someone else’s outcome resets the clock." · N5 "Auction Slide Deck  ·  Sign out" (note: There would be only 1 slide deck for each site) · N6 "It remains one for the rest of the phase.""*
+- N1–N4: the three full walkthrough decks (and their menu copies) take those lines: slide 2's "Four phases" line; Things to remember's cap line; the e-mail slide's first sentence (its second unchanged); the timer card without "— and the phase cannot end while people are still bidding."
+- N5: the menu slide's card line ends "Auction Slide Deck  ·  Sign out" (as made). His note: one slide deck per site.
+- N6: the rules slide keeps the site's words "It remains one for the rest of the phase." (as made).
 Status: RULED.
