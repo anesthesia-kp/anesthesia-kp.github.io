@@ -1,9 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 3 Dec 2026** — build 588 released (the ☰ Auction Slide Deck item); staff 301 / admin 467 live.
+**LAST REVISED: 4 Dec 2026** — schedule 170–173 filed (SQ-13 engine phase 1 and his choices), not yet pushed.
 
 **LIVE, verified at the pushed commit, 3 Dec 2026: auction admin 467 · staff (index) 301 · mobile 19 · schedule admin 169 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 11:03 PM 3 Dec in his Chrome: auction at `d80ff05` (301 / 19 / 467, and `b`) / schedule `2477db5` (58 / 169); the last release: build 588 (the ☰ Auction Slide Deck item, its admin Settings link, "Tied" off the Strict line, Rules 5.10 / 2.49 / 7.17; pages only) — by him with ▶ RELEASE about 11:01 PM 3 Dec (auction `d80ff05`, schedule `2477db5`, tests `33b1a0b`, hub `cc6321b`); his *"pushed"*.**
+
+**FILED, NOT YET PUSHED: schedule 170–173 (admin 173 / staff 58), filed 4 Dec 2026 (170–172 ~6:00 AM, 173 ~9:04 AM) — SQ-13 engine phase 1 (DECISIONS §661, §662; schedule BUILD-LOG 170–173), with the tests and hub records. Goes with his next ▶ RELEASE.**
 
 
 
