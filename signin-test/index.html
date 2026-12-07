@@ -20,6 +20,7 @@ button.main{background:#3F7A55;border-color:#3F7A55;color:#fff}
 #result{margin-top:12px;padding:16px;border-radius:12px;background:#fff;border:1px solid #d9d5c9;font-size:1.05rem;min-height:3.2em}
 #result.ok{background:#e7f2ea;border-color:#3F7A55}
 #result.bad{background:#f6e9e9;border-color:#a65a5a}
+#log{margin-top:16px;font:12px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;color:#4a505a}
 </style>
 </head>
 <body>
@@ -29,6 +30,7 @@ button.main{background:#3F7A55;border-color:#3F7A55;color:#fff}
 <button class="main" id="bRedirect">Sign in with redirect</button>
 <button id="bOut">Sign out</button>
 <div id="result">Checking…</div>
+<div id="log"></div>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth, onAuthStateChanged, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, signOut } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
@@ -52,13 +54,24 @@ $('mode').textContent = standalone ? 'Open as: Home Screen web app' : 'Open as: 
 function getTries(){ try{ return JSON.parse(localStorage.getItem('sitTries')||'{}'); }catch(_){ return {}; } }
 function setTries(t){ try{ localStorage.setItem('sitTries', JSON.stringify(t)); }catch(_){} }
 function addTry(way){ const t=getTries(); t.way=way; t[way]=(t[way]||0)+1; setTries(t); }
-function show(text, kind){ const r=$('result'); r.textContent=text; r.className=kind||''; }
+function show(text, kind){ const r=$('result'); r.textContent=text; r.className=kind||''; note('box: '+text); }
+// Event log (§675 item 6): what the page saw, in seconds since the last tap — to find the brief red line.
+let t0=0;
+function note(what){ const t=t0 ? ((performance.now()-t0)/1000).toFixed(1)+'s ' : '— '; const l=$('log'); l.textContent += t + what + '\n'; }
+function tap(way){ t0=performance.now(); $('log').textContent=''; note('tap: '+way+' (visible='+document.visibilityState+', focus='+document.hasFocus()+')'); }
+document.addEventListener('visibilitychange', ()=>note('page '+document.visibilityState));
+window.addEventListener('focus', ()=>note('focus'));
+window.addEventListener('blur', ()=>note('blur'));
+window.addEventListener('pagehide', ()=>note('pagehide'));
+window.addEventListener('pageshow', ()=>note('pageshow'));
 
 let pending=false, timer=null;
 function armWatch(){
   if(!pending || document.visibilityState!=='visible') return;
   if(timer) clearTimeout(timer);
+  note('8 s check started');
   timer=setTimeout(()=>{ timer=null; if(!pending) return; pending=false;
+    note('8 s check ended: '+(auth.currentUser ? 'signed in' : 'not signed in'));
     if(auth.currentUser) return;
     const t=getTries(); show('Google sign-in didn\'t finish (' + (t.way||'') + ', try ' + (t[t.way]||1) + ').', 'bad'); }, 8000);
 }
@@ -68,15 +81,16 @@ window.addEventListener('focus', armWatch);
 function provider(){ const p=new GoogleAuthProvider(); p.setCustomParameters({prompt:'select_account'}); return p; }
 
 $('bPopup').addEventListener('click', ()=>{
-  addTry('pop-up'); pending=true; show('Signing in with pop-up…');
+  tap('pop-up'); addTry('pop-up'); pending=true; show('Signing in with pop-up…');
   // Opened straight from the tap: nothing is waited for first.
-  signInWithPopup(auth, provider()).catch(e=>{
+  signInWithPopup(auth, provider()).then(()=>note('pop-up answered')).catch(e=>{
+    note('pop-up error: '+((e&&e.code)||e));
     if(e && e.code==='auth/cancelled-popup-request') return;
     pending=false; show('Pop-up sign-in failed: ' + ((e&&e.code)||e), 'bad');
   });
 });
 $('bRedirect').addEventListener('click', ()=>{
-  addTry('redirect'); show('Signing in with redirect…');
+  tap('redirect'); addTry('redirect'); show('Signing in with redirect…');
   signInWithRedirect(auth, provider()).catch(e=>{ show('Redirect sign-in failed: ' + ((e&&e.code)||e), 'bad'); });
 });
 $('bOut').addEventListener('click', ()=>{
@@ -86,6 +100,7 @@ $('bOut').addEventListener('click', ()=>{
 
 getRedirectResult(auth).catch(e=>{ show('Redirect sign-in failed: ' + ((e&&e.code)||e), 'bad'); });
 onAuthStateChanged(auth, u=>{
+  note('sign-in state: '+(u ? 'signed in' : 'signed out'));
   if(u){
     pending=false; if(timer){ clearTimeout(timer); timer=null; }
     const t=getTries(); const n=t.way ? t[t.way] : 0;
