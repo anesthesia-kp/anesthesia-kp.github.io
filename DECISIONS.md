@@ -688,6 +688,7 @@
 | §671 |  | THE QUICK GUIDE IN THE ☰ MENU: THE VIDEOS PLAY INSIDE THE SITE; PLANNED AFTER THE LAST TWO VIDEOS — 5 Dec 2026 11:03–11:06 AM |  |
 | §672 |  | THE QUICK GUIDE PLAN (BUILD 591): HIS FOUR ANSWERS; A LOOSE + SPLIT WEEKS DECK; CAPTIONS STAY PUT — 5 Dec 2026 11:23–11:27 AM | RULED |
 | §673 |  | THE QUICK GUIDE AND THE DECK ON A PHONE: FULL-SIZE VIDEO THAT COMES BACK BY ITSELF; THE SLIDES SHOWN INSIDE THE SITE — 6 Dec 2026 6:25–6:32 PM |  |
+| §674 |  | THE QUICK GUIDE ON A COMPUTER: FULL SCREEN, LEFT BY ITSELF AT THE END (B) — 6 Dec 2026 7:23–7:24 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10317,4 +10318,13 @@ His words, verbatim (session "Vacation Auction 6 Dec 2026 V1", his phone checks 
 - 5 Plan: `tests/docs/build592-guide-deck/PLAN.md` (build 592, staff 305 / admin 471); a phone test page before anything is filed.
 - 6 ~6:55 PM the phone test page sent (artifact "Build 592 test page"); the Rules wording 7.17 / 7.18 put to him (PLAN C). 6:46 PM his, verbatim: *"looks good, go"* — RULED: the test page approved, the wording approved as written, GO on build 592 in this session (rule 25: build here).
 - 7 ~7:25 PM BUILT AND FILED: build 592 (staff 305 / admin 471, MD + CRNA + testing; BUILD-LOG 592) — the web app's slide box (168 slide pictures in guide/deck-N/slides/), the phone's full-size player left by itself, the computer's phone-shaped box, Rules 7.17 / 7.18 in his wording. Gates green (test-592 53/0, honesty on 591 FAILED 31/32; test-591 re-aimed 74/0; test-563 71/0; the 57 suites reading the changed pages green but for old reds alike on 591); rehearsal site republished (40/40). Waits for his ▶ RELEASE (auction, tests and hub repos) and his phone check on the testing site.
+- 8 7:22 PM his, verbatim: *"pushed.  handoff"* — RELEASED at `a87addb` (tests `10929f5`, hub `98b6886`); served 305 / 19 / 471 on MD (and `b`), CRNA and testing, schedule 59 / 174, deck-4's slide 44 answering — read ~7:24 PM in his Chrome. The computer box then found too small (§674).
+Status: LIVE (the computer box replaced by §674).
+
+## §674 — THE QUICK GUIDE ON A COMPUTER: FULL SCREEN, LEFT BY ITSELF AT THE END (B) — 6 Dec 2026 7:23–7:24 PM
+His words, verbatim (session "Vacation Auction 6 Dec 2026 V1", after releasing build 592 at `a87addb`): (7:23 PM) *"pushed.  the web based videos are worse than ebfore, way too small now."* · (7:24 PM) *"even smaller than my phone!"*
+- 1 READ (Claude, from the 592 code): the computer box (§673 item 2 (2)) is capped at 78% of the window's height minus the Back row (`#guideVideo` `calc(min(78dvh,870px) - 56px)` above 820 px wide) — with the browser's bars, about 11 cm tall on a laptop. Claude's error: the cap was set for the page's 115% zoom and never checked against a real window. A tall phone recording on a wide screen can only be as tall as the screen. Put to him: (A) the box as tall as the window, Back beside it; (B, recommended) full screen on a computer too, left by itself at the end, as on a phone.
+- 2 7:24 PM his, verbatim: *"b"* — RULED: (B). A click on a video opens it full screen on a computer as on a phone; at its end, or when full screen is closed part way, the page leaves full screen and shows the list. The phone-shaped box stays only as the fallback where full screen is refused. Replaces §673 item 2 (2).
+- 3 ~7:25 PM plan put to him (build 593, staff 306 / admin 472): every device that allows it asks full screen in the click (an iPhone keeps its own player); `fullscreenchange` brings the list back on any device; the box only where full screen is refused; Rules 7.18 reworded to "Quick Guide (☰ menu) — a list of short videos: alerts, split weeks (only while Split weeks is on), the web app, placing and changing a bid, reading your board. The one chosen plays full screen; when it ends, or when full screen is closed, the list comes back. Nothing changes in the auction." His words, verbatim: (7:25 PM) *"here"* · *"go"* · (7:26 PM) *"wording approved"* — RULED: GO on build 593 in this session, the 7.18 wording as written.
+- 4 ~7:40 PM BUILT AND FILED: build 593 (staff 306 / admin 472, MD + CRNA + testing; BUILD-LOG 593). Gates green (test-593 15/0, honesty on 592 FAILED 10/13; test-592 and test-591 re-aimed, 53/0 and 74/0); rehearsal site republished. Waits for his ▶ RELEASE.
 Status: BUILT.
