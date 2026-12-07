@@ -65,9 +65,12 @@ window.addEventListener('blur', ()=>note('blur'));
 window.addEventListener('pagehide', ()=>note('pagehide'));
 window.addEventListener('pageshow', ()=>note('pageshow'));
 
-let pending=false, timer=null;
+let pending=false, timer=null, wentHidden=false;
+// [§675 fix A] the 8 s check starts only once the page has really been hidden (Google's sheet over it) and is shown again —
+// never from the focus event that fires a split second after the tap.
 function armWatch(){
-  if(!pending || document.visibilityState!=='visible') return;
+  if(document.visibilityState==='hidden'){ if(pending) wentHidden=true; return; }
+  if(!pending || !wentHidden) return;
   if(timer) clearTimeout(timer);
   note('8 s check started');
   timer=setTimeout(()=>{ timer=null; if(!pending) return; pending=false;
@@ -76,14 +79,13 @@ function armWatch(){
     const t=getTries(); show('Google sign-in didn\'t finish (' + (t.way||'') + ', try ' + (t[t.way]||1) + ').', 'bad'); }, 8000);
 }
 document.addEventListener('visibilitychange', armWatch);
-window.addEventListener('focus', armWatch);
 
 function provider(){ const p=new GoogleAuthProvider(); p.setCustomParameters({prompt:'select_account'}); return p; }
 
 $('bPopup').addEventListener('click', ()=>{
-  tap('pop-up'); addTry('pop-up'); pending=true; show('Signing in with pop-up…');
+  tap('pop-up'); addTry('pop-up'); pending=true; wentHidden=false; shownUid=''; show('Signing in with pop-up…');
   // Opened straight from the tap: nothing is waited for first.
-  signInWithPopup(auth, provider()).then(()=>note('pop-up answered')).catch(e=>{
+  signInWithPopup(auth, provider()).then(r=>{ note('pop-up answered'); signedIn(r && r.user, 'answer'); }).catch(e=>{
     note('pop-up error: '+((e&&e.code)||e));
     if(e && e.code==='auth/cancelled-popup-request') return;
     pending=false; show('Pop-up sign-in failed: ' + ((e&&e.code)||e), 'bad');
@@ -94,18 +96,25 @@ $('bRedirect').addEventListener('click', ()=>{
   signInWithRedirect(auth, provider()).catch(e=>{ show('Redirect sign-in failed: ' + ((e&&e.code)||e), 'bad'); });
 });
 $('bOut').addEventListener('click', ()=>{
-  setTries({}); pending=false;
+  setTries({}); pending=false; shownUid='';
   signOut(auth).then(()=>show('Signed out.')).catch(e=>show('Sign out failed: ' + ((e&&e.code)||e), 'bad'));
 });
 
 getRedirectResult(auth).catch(e=>{ show('Redirect sign-in failed: ' + ((e&&e.code)||e), 'bad'); });
+// [§675 fix B] One way to show a sign-in, reached from the sign-in listener OR from Google's answer — whichever comes first.
+let shownUid='';
+function signedIn(u, by){
+  if(!u || shownUid===u.uid) return;
+  shownUid=u.uid; note('box set by: '+by);
+  pending=false; if(timer){ clearTimeout(timer); timer=null; }
+  const t=getTries(); const n=t.way ? t[t.way] : 0;
+  show('Signed in as ' + (u.email||'(no e-mail)') + (t.way ? ' with ' + t.way + ', on try ' + n + '.' : '.'), 'ok');
+  setTries({}); // the next sign-in counts from 1
+}
 onAuthStateChanged(auth, u=>{
   note('sign-in state: '+(u ? 'signed in' : 'signed out'));
   if(u){
-    pending=false; if(timer){ clearTimeout(timer); timer=null; }
-    const t=getTries(); const n=t.way ? t[t.way] : 0;
-    show('Signed in as ' + (u.email||'(no e-mail)') + (t.way ? ' with ' + t.way + ', on try ' + n + '.' : '.'), 'ok');
-    setTries({}); // the next sign-in counts from 1
+    signedIn(u, 'listener');
   } else if(!pending && $('result').textContent==='Checking…'){
     show('Not signed in.');
   }
