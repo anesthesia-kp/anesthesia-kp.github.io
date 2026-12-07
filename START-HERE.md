@@ -1,44 +1,9 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 5 Dec 2026** — FILED line: build 591 (the ☰ Quick Guide, §671–§672) filed beside 590.
+**LAST REVISED: 6 Dec 2026** — LIVE line: builds 590–591 and schedule 174 released (6:11 PM 6 Dec).
 
-**LIVE, verified at the pushed commit, 4 Dec 2026: auction admin 468 · staff (index) 302 · mobile 19 · schedule admin 173 / staff 58** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 10:43 AM 4 Dec in his Chrome: auction at `fd5fe05` (302 / 19 / 468) / schedule `6848c24` (58 / 173); the last release: build 589 (split weeks only while bidding is open; a locked week never offered, ticked or opened; Rules 6.32 — §663; pages only) — by him with ▶ RELEASE about 10:41 AM 4 Dec (auction `fd5fe05`, tests `3ec6b47`, hub `5d2ccc9`); his *"pushed"*.**
-
-**FILED, NOT YET PUSHED: auction build 590 (staff 303 / admin 469) and schedule 174 (staff 59 / admin 174) — Google sign-in in one try (§670); auction build 591 (staff 304 / admin 470, MD + CRNA + testing) — the ☰ Quick Guide videos and the Auction Slide Deck kept with the site (§671–§672). Both go with his next ▶ RELEASE.**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**LIVE, verified at the pushed commit, 6 Dec 2026: auction admin 470 · staff (index) 304 · mobile 19 · schedule admin 174 / staff 59** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 6:12 PM 6 Dec in the app's built-in browser (his Chrome not connected): auction at `6532169` (304 / 19 / 470, all three sites; `guide/deck-4/Auction-Slide-Deck.pdf` served) / schedule `9574ca3` (59 / 174); the last release: builds 590–591 (Google sign-in in one try, §670 · the ☰ Quick Guide and the Auction Slide Deck kept with the site, §671–§672) and schedule 174 (sign-in) — by him with ▶ RELEASE about 6:11 PM 6 Dec (auction `6532169`, schedule `9574ca3`, tests `5ad12ba`, hub `c33e3d0`); his *"pushed"*.**
 
 **📥 THIS FILE IS READ FROM THE DISK — NEVER PASTED, AND NO LONGER SENT TO THE OUTPUTS COLUMN (§280, 15 Oct 2026, replacing §212; his *"yes stop that"*).** Every session opens on the short fixed message in `SESSION-START.md`, which sends Claude here. **At the hand-over (the closing checklist) — and ONLY then, never mid-session — that short message goes IN THE CHAT, in its own copy-box** (§458: commit lines no longer go in the chat) (owner, 15 Oct 2026: *"I also want you to always present the new, shortened start here message with the commit lines within the chat so it's easy to copy and start the next session.  Ensure that's remembered."* — narrowed 12:01 PM: *"next session start message should only be displayed when handoff routine is performed."*). Copy it from the file, never retype it. If a whole copy of this file is pasted anyway, the disk copy still governs (rule 13).
 
