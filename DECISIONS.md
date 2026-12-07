@@ -678,6 +678,15 @@
 | §661 |  | THE ENGINE (SQ-13 PHASE 1): DESIGN AND BUILD OVERNIGHT — 3 Dec 2026 11:17 PM | LIVE |
 | §662 |  | ENGINE MORNING CHOICES E1–E5 — 4 Dec 2026 7:53 AM | LIVE |
 | §663 |  | SPLIT WEEKS: THE "INTERESTED" TICK ONLY WHILE BIDDING IS OPEN; A WEEK CLICKED ONLY WHILE BIDDING IS OPEN — 4 Dec 2026 10:03–10:04 AM |  |
+| §664 |  | NOTHING SAID ABOUT THE SESSION NUMBER IN THE CHAT — 4 Dec 2026 10:56 AM | LIVE |
+| §665 |  | QUICK GUIDE VIDEOS: FOUR, EACH 60 SECONDS OR LESS — 5 Dec 2026 9:06–9:16 AM | RULED |
+| §666 |  | A FIFTH QUICK GUIDE VIDEO: THE WEB APP; SHORT CAPTIONS IN EVERY VIDEO — 5 Dec 2026 9:17 AM | RULED |
+| §667 |  | THE ALERTS VIDEO: CAPTIONS UP LONG ENOUGH TO READ; TRIMMED TO ABOUT 80 SECONDS — 5 Dec 2026 9:42–9:47 AM | | RULED |
+| §668 |  | QUICK GUIDE VIDEOS: THE POINTER WAITS BESIDE A BUTTON, MOVES ONTO IT ONLY TO TAP; SPLIT WEEKS 15% FASTER — 5 Dec 2026 10:16 AM | | RULED |
+| §669 |  | THE WEB APP VIDEO: HIS OWN IPHONE RECORDING, EDITED WITH CAPTIONS — 5 Dec 2026 10:19 AM | | RULED |
+| §670 |  | GOOGLE SIGN-IN IN ONE TRY: PLAN A ON EVERY SIGN-IN PAGE, SCHEDULE INCLUDED — 5 Dec 2026 10:31–10:37 AM |  |
+| §671 |  | THE QUICK GUIDE IN THE ☰ MENU: THE VIDEOS PLAY INSIDE THE SITE; PLANNED AFTER THE LAST TWO VIDEOS — 5 Dec 2026 11:03–11:06 AM |  |
+| §672 |  | THE QUICK GUIDE PLAN (BUILD 591): HIS FOUR ANSWERS; A LOOSE + SPLIT WEEKS DECK; CAPTIONS STAY PUT — 5 Dec 2026 11:23–11:27 AM | RULED |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10210,3 +10219,89 @@ Session "Vacation Auction 4 Dec 2026 V2". Phase 4 starts next week (his 9:55 AM)
 - 10 **10:45 AM his, verbatim:** *"it checks out.  thanks"* — checked on the testing site.
 Status: RELEASED (build 589).
 
+
+## §664 — NOTHING SAID ABOUT THE SESSION NUMBER IN THE CHAT — 4 Dec 2026 10:56 AM
+Session "Vacation Auction 4 Dec 2026 V3". Claude's opening report added a note on why the session number was what it was. His words, verbatim: *"you keep mentioning session number.  can we stop talking about this?"*
+- 1 RULED: the session name stays the first line of the first reply (§185; step 0's counting unchanged, §660); nothing else about it goes in the chat — no note on the number, how it was counted or a mismatch. Claude settles the number silently (checking `HANDOFF-ARCHIVE.md` when needed).
+- 2 START-HERE §4 step 0 carries the line.
+Status: LIVE.
+
+
+## §665 — QUICK GUIDE VIDEOS: FOUR, EACH 60 SECONDS OR LESS — 5 Dec 2026 9:06–9:16 AM
+His words, verbatim: (9:06 AM) *"could the site create a short tutorial that shows users how to find and use alerts and split weeks?  Accessed from menu."* · (9:08 AM) *"I mean a sorta interactive thing where the site moves a cursor around clicking on things as a demonstration within the site itself"* · *"not sure i want it, exploring ideas here"* · (9:09 AM) *"it doesn't have to actually click, it could be a recording of sorts"* · (9:10 AM) *"Yes, do that please.  Use Aaron Frankel and Vacation Goddess as the names.  do you need more than 2 users?"* · (9:14 AM) *"I would want at least 2 videos for setting and changing alerts and another that covers all aspects of split weeks, 60 seconds or less is ideal.  Are there other videos that would be useful for users?  Not sure if placing/changing bids needs one?"* · (9:16 AM, to Claude's five — setting an alert, changing an alert, split weeks, placing and changing a bid, reading your board) *"All alerts get 1 video.  Split weeks another.  Only 4 then."*
+- 1 Recorded videos (a pointer moving and tapping, short captions), made from a private rehearsal copy with fake data — never the live sites; the names Aaron Frankel and Vacation Goddess (§657).
+- 2 FOUR videos, each 60 seconds or less: (a) Alerts — all of it in one; (b) Split weeks; (c) placing and changing a bid; (d) reading your board.
+- 3 First: a sample of (a), published as a test page for his phone. Whether the site gets a ☰ "Quick Guide" item for them (an auction build, §92) is not ruled — exploring.
+Status: RULED (1, 2); 3 exploring.
+
+
+## §666 — A FIFTH QUICK GUIDE VIDEO: THE WEB APP; SHORT CAPTIONS IN EVERY VIDEO — 5 Dec 2026 9:17 AM
+His words, verbatim: *"Phone app would be another great one, figure out how."* · *"Have short captions to describe what's happening in each one"*
+- 1 A fifth video: adding the auction to a phone's Home Screen as a web app (§558), and turning on push alerts in it. It happens in Safari / Chrome, outside the site, so it cannot be recorded from the rehearsal copy — how to make it is Claude's to put to him.
+- 2 Every video carries short captions saying what is happening at each step.
+- 3 9:17 AM his, verbatim: *"Use wording I've approved when I have"* — every caption takes his approved words where they exist (the site's own words, the decks' ruled lines, §655 / §659); new words only where none exist, and those are shown to him.
+Status: RULED.
+
+
+## §667 — THE ALERTS VIDEO: CAPTIONS UP LONG ENOUGH TO READ; TRIMMED TO ABOUT 80 SECONDS — 5 Dec 2026 9:42–9:47 AM
+His words, verbatim, on the sample (test page "Quick Guide: Alerts", 48 s): (9:42 AM) *"the explanations need to stick around a few seconds longer, too fast"*.
+- 1 Every caption stays up long enough to read: 1 s plus a third of a second a word, at least 2.5 s (the recorder's rule, `tests/docs/quick-guide-video`).
+- 2 Put to him (question buttons) with the Alerts video then at 1 min 43 s: **his pick "Trim to about 80 seconds"** — opening a recent alert, the KP e-mail line and "Every e-mail also comes as an alert on that device." are left out; setting and changing an alert stay whole. (Not taken: keep everything; two Alerts videos.) The 60-second target (§665) gives way to readable captions for this video.
+- 3 9:56 AM his, verbatim: *"doesn't matter what phase, whatever caption"* — the videos are recorded in whatever phase suits them (the heading's phase does not matter); the new caption "Change or Remove it here." stands.
+Status: RULED.
+
+
+## §668 — QUICK GUIDE VIDEOS: THE POINTER WAITS BESIDE A BUTTON, MOVES ONTO IT ONLY TO TAP; SPLIT WEEKS 15% FASTER — 5 Dec 2026 10:16 AM
+His words, verbatim, on the Split weeks test page: *"change it so that arrows are right next to buttons instead of covering them and then at the last fraction of a second move the arrow on top so it clicks.  Will be easier to see what's being clicked this way.  okay to speed up this video by 15%."*
+- 1 In every video the pointer comes to rest beside the button (below it, or above it at the screen's foot) so the button stays readable, and moves onto it only in the last fraction of a second, as it taps.
+- 2 The Split weeks video plays 15% faster (100 s → about 87 s). SUPERSEDED by item 4.
+- 3 10:17 AM his, verbatim: *"don't cover words or images is the main point, or as minimally as possible"* — the resting place is chosen around the button as the one where the arrow covers the least text, pictures and controls (the caption included), then the nearest.
+- 4 10:18 AM his, verbatim: *"The actual clicking through things is the right speed.  1/3 second per word seems too slow however."* — the taps keep their speed; the captions read faster: 1 s plus a quarter of a second a word, at least 2.2 s (replaces §667 item 1's third of a second). Read as the shortening he asked for in item 2, so the whole-video speed-up is not applied on top.
+- 5 10:37–10:38 AM his, verbatim: *"in the videos, would be easier if the captions are closer to where the action of the arrow is"* · *"but i also don't want the captions covering anything important on screen, but having to read the bottom and then look at the top is not great"* — each caption sits next to where the pointer is working, at the place there that covers the least text and pictures, rather than at the top or foot of the screen.
+Status: RULED.
+
+
+## §669 — THE WEB APP VIDEO: HIS OWN IPHONE RECORDING, EDITED WITH CAPTIONS — 5 Dec 2026 10:19 AM
+His words, verbatim: *"use phone video and edit to explain what's happening"* — with his screen recording attached (5 Dec 2026, 10:01 AM, 89 s).
+- 1 The web app video (§666) is cut from his recording: the steps kept, his private content cut or blurred (inbox, contacts, his e-mail address, the other apps on his Home Screen), the pointer and tap ring added as in the other videos (§668), and the deck's approved Web App lines as captions (§655). The recording itself is not filed (it shows his inbox).
+- 2 10:34 AM his, verbatim: *"phone app video needs to slow down a bit."* — the web app video plays at 80% speed (36 s → 45 s).
+- 3 10:47 AM his, verbatim: *"you also missed the view more click in phone app video"* · 10:49 AM *"and moving the captions"* — the View More tap gets its own step and caption (NEW words "In Chrome, tap View More", put to him), and each caption sits beside its tap (§668 item 5); 47 s. ~11:03 AM his pick (question buttons): **"In Chrome, tap View More"**; the page republished with all three (his yes).
+Status: RULED.
+
+
+## §670 — GOOGLE SIGN-IN IN ONE TRY: PLAN A ON EVERY SIGN-IN PAGE, SCHEDULE INCLUDED — 5 Dec 2026 10:31–10:37 AM
+His words, verbatim: (10:31 AM) *"i wanted to ask why i often have to enter google sign in twice, that happens all the time with this site login."* · (10:34 AM) *"i don't understand A. is it a code change?  or a behavior change on my part?"* · (10:35 AM) *"yes, for all sign-ins, schedule included - so 8 pages i think"* · (10:36 AM) *"is it right that it's 8 pages?"* · *"would it include future built new sites?"*
+- 1 Plan A, for all eight sign-in pages (MD, CRNA and testing staff + admin, stamped from the MD pages; schedule staff + admin): Google opens straight from the tap; a lost answer is said; a second tap shows no false error. A code change only — staff sign in as they do today. Plan: `tests/docs/signin-popup-fix/PLAN.md` (auction build 590, schedule 174). Building waits for his go on the plan (§92).
+- 2 Future sites: stamped copies carry it; a new check fails on any page that signs in the slow way or says nothing on a lost answer; START-HERE rule 40.
+- 3 ~10:40 AM his picks (question buttons): the lost-answer line **"Google sign-in didn't finish. Tap Sign in with Google again."** on all eight pages · **"Build here"** — GO (§92), built this session after the video caption change.
+- 4 ~10:50 AM FILED: auction build 590 (staff 303 / admin 469, MD + CRNA + testing) and schedule 174 (staff 59 / admin 174), pages only — BUILD-LOGs; test-590-signin 102/0, honesty FAILED on 8ebbd54/6848c24; START-HERE rule 40. Waits for his ▶ RELEASE.
+Status: FILED (auction 590, schedule 174).
+
+
+## §671 — THE QUICK GUIDE IN THE ☰ MENU: THE VIDEOS PLAY INSIDE THE SITE; PLANNED AFTER THE LAST TWO VIDEOS — 5 Dec 2026 11:03–11:06 AM
+His words, verbatim: (11:03 AM) *"have you already made the new link for the videos through the menu?"* — answered: no (§665 item 3: not ruled; an auction change needs his go, §92). Put to him (question buttons): a ☰ item opening a link he sets in Settings (as Auction Slide Deck) or the videos inside the site. His answers: (how) *"is it easy to embed within the site?"* · (when) **"After the last 2 videos"**.
+- 1 The menu item is planned after the placing-and-changing-a-bid and reading-your-board videos are made.
+- 2 Answered (~11:05 AM): yes — a ☰ "Quick Guide" item opening a box that lists the videos, each playing in the box; the video files kept with the site (about 2–3 MB each, loaded only when one is played, served by GitHub, no Firebase reads); one path works on the MD, CRNA and testing sites; a changed video goes out with a release; a Rules line (rule 24). Not ruled: which way.
+- 3 11:04 AM his, verbatim: *"not sure i want that, want more info first"* — the two ways compared for him in the chat (inside the site: one tap, no Drive, a changed video goes with a release; a Settings link: he swaps videos himself on Drive, staff leave the site). 11:06 AM his, verbatim: *"I prefer within the site.  Can the auction slide deck do the same?"* — RULED: the Quick Guide videos play inside the site (a ☰ item opening a box); planned after the last two videos. The slide deck question answered in the chat, not ruled.
+- 4 The deck, put to him (~11:07 AM): (1) the PDF kept with each site and opened from the site's own address (the phone's own PDF viewer: every page, no Drive), or (2) its pages as pictures in a box inside the site — either way a new deck goes out with a release, giving up §654's set-it-in-Settings. 11:08 AM his, verbatim: *"2 sounds better to me"* · then *"1 is actually fine"* — RULED: (1), planned with the Quick Guide menu item after the last two videos.
+Status: RULED (videos inside the site; the deck's PDF kept with each site, opened from its own address; both planned after the last two videos).
+
+
+## §672 — THE QUICK GUIDE PLAN (BUILD 591): HIS FOUR ANSWERS; A LOOSE + SPLIT WEEKS DECK; CAPTIONS STAY PUT — 5 Dec 2026 11:23–11:27 AM
+His words: (11:23 AM) *"go"* — the plan written, `tests/docs/build591-quick-guide/PLAN.md`. Its four questions (question buttons, ~11:25 AM): in place of an answer to Q1 he wrote, verbatim, *"too much caption jumping around"*; Q2–Q4 unanswered.
+- 1 The videos: a caption stays where it is placed until the next caption (no longer following the pointer from target to target); all five re-made.
+- 2 11:25 AM his, verbatim: *"auction slide deck is now actually loose setting with split weeks.  do we have that version?"* — no: the decks are Loose (no split slides), Strict, Strict + split weeks. · *"q1-4 didn't get answered"* — asked again (question buttons, ~11:27 AM). **His picks:** Q1 **"Match the site's current rules"** — the deck follows the site's rule set and split weeks switch, and a **Loose + split weeks** deck is made first (the Loose deck with the split slides of the Strict + split deck and the site's split rules line); Q2 **"Same videos on the CRNA site"**; Q3 **"Remove the card"**; Q4 **"Just above Auction Slide Deck"**.
+- 3 Made (~11:35 AM): **Loose + split weeks** deck — `tests/docs/build591-quick-guide/loose-split/Auction Slide Deck.{pptx,pdf}`, 44 slides, by `make-loose-split.py`: the Loose deck whole; "The menu button" from the Strict + split deck (its menu lists Split weeks); "Split weeks", "Interested in a split?", "Setting up a split" after "Notify if a week opens up — examples"; the site's split line (word for word, `splitRuleLine()`) in the second rules slide right after the high-demand line, where the site's Rules & Reminders puts it. No rule-set name on any slide (rule 28 check). Nothing new written.
+- 4 ~11:55 AM all five videos re-cut so captions stay put (web app: one height per caption; recorder: a new caption stays where the last one was unless that spot covers the target, the pointer or much text). Asked (question buttons, ~11:56 AM) — **his picks:** **"Replace them now"** (the "Quick Guide videos" test page republished with the five) and **"Build here"** (build 591 in this session, rule 25).
+- 5 ~12:05 PM asked (question button) whether the Split weeks video shows while split weeks are off — **his pick: "Hide it when split weeks are off"** (four videos while off, five while on, as the ☰ Split weeks item).
+- 6 11:51 AM his, verbatim: *"Add the adding push alerts to the phone app video because it belongs there.  okay for it to be in 2 places."* — the web app video gets the push-alert steps (☰ → Alerts → Settings → Push alerts on this device → Allow) as steps on screen, not only its closing line; they stay in the Alerts video too.
+- 7 ~12:10 PM asked which footage — **his pick: "You record it on your iPhone"** (the real Allow prompt); the push steps are edited in from his recording when it comes. Build 591 carries whichever web app cut is current when it is filed.
+- 8 ~12:20 PM BUILT AND FILED: build 591 (staff 304 / admin 470, MD + CRNA + testing) as planned with Q1–Q5 and items 6–7 (the web app video with his push steps, 60 s); gates green, honesty failed on 590 (tests/docs/build591-quick-guide/CHECKPOINT.md); rehearsal site republished. Waits for his ▶ RELEASE and his phone check.
+- 9 1:15–1:18 PM his, verbatim (on his phone, the rehearsal site): *"On my phone, I have to scroll to see the video within the artifact"* · *"Would it work better if I opened it from Chrome?"* (no — the box leaves too little room on every phone) · *"I can't even see the entire video when Won is playing"* · *"I very much want the video to fill as much of the screen as possible"* — build 591 changed before release: the Quick Guide box fills the screen (small margins), each video takes all the height left by the title line and Done, whole, no scrolling within a video.
+- 10 1:18 PM his, verbatim: *"It doesn't make sense to have all the videos together on that one page. There needs to be a selection process for which video the user wants to watch and after the video completes, it goes back to that menu."* — the Quick Guide becomes a list to choose from (title, length, still); a choice opens that one video filling the screen and plays it; when it ends — or on Back — it returns to the list. Supersedes item 9's box of videos.
+- 11 ~1:25 PM the list-and-player built on the rehearsal site (the video ~92% of a phone's height; its end returns to the list). 1:31 PM his, verbatim: *"Ideally, I would be able to see the entire list of videos available without having to scroll. I think they could be made narrower so that they fit."* — the rows made shorter (a smaller still, less padding) so all five fit on a phone without scrolling; checked at 390 × 844 and 375 × 667.
+- 12 ~1:42 PM build 591 REFILED with items 9–11 (list + full-screen player + short rows); all gates green; rehearsal site republished. Waits for his ▶ RELEASE (with 590) and his phone check.
+- 13 5:07 PM his, verbatim: *"Quick guide is great. Haven't pushed yet. I couldn't access the slide deck from the rehearsal site."* — READ: the four PDFs are on the rehearsal site (served as PDFs) and the item's address was checked in a plain browser (each opens a PDF, test-591 B1); the rehearsal page runs inside the Claude viewer's protected frame, which is the likely block on opening a new tab. Not confirmed in his Chrome (not reachable at 5:07 PM). Asked what the tap did; the real check is the testing site after his ▶ RELEASE.
+- 14 5:09 PM his, verbatim: *"On the menu. Click and Nothing happened"* — the item shown, the tap silent: the mark of a protected frame refusing a new tab (no error, no page). Nothing changed in the build; checked on the testing site after the release.
+- 15 5:10 PM his, verbatim: *"Can we embed the slide deck in the site?  Or not a great idea?"* — answered: the PDF itself does not embed well (an iPhone shows only its first page in a frame; Android shows none); the way that works is item 4's option (2), the pages as pictures in a viewer like the Quick Guide's. Recommended keeping build 591's link and deciding after he tries it on the testing site. 5:12 PM his, verbatim: *"Sounds good, thanks"* — RULED: build 591 goes as filed; the in-site slide viewer is decided after his testing-site look.
+Status: RULED.
