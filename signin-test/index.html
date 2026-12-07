@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- answers: the Home Screen web app Google sign-in test page (§675) — signs in on the testing project through the sign-in helper kept on this site's own address (/__/auth/); reads and writes no data -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Sign-in Test</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sign-in Test">
+<link rel="apple-touch-icon" href="/vacation/img/app-icons/md-staff-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f6f5f0;color:#1f2329;padding:max(24px,env(safe-area-inset-top)) 20px 32px;line-height:1.4}
+h1{font-size:1.5rem;margin-bottom:6px}
+#mode{font-size:.95rem;color:#4a505a;margin-bottom:20px}
+button{display:block;width:100%;font:inherit;font-size:1.1rem;font-weight:600;padding:16px;margin-bottom:12px;border-radius:12px;border:1px solid #b9b4a6;background:#fff;color:#1f2329}
+button.main{background:#3F7A55;border-color:#3F7A55;color:#fff}
+#result{margin-top:12px;padding:16px;border-radius:12px;background:#fff;border:1px solid #d9d5c9;font-size:1.05rem;min-height:3.2em}
+#result.ok{background:#e7f2ea;border-color:#3F7A55}
+#result.bad{background:#f6e9e9;border-color:#a65a5a}
+</style>
+</head>
+<body>
+<h1>Sign-in Test</h1>
+<div id="mode"></div>
+<button class="main" id="bPopup">Sign in with pop-up</button>
+<button class="main" id="bRedirect">Sign in with redirect</button>
+<button id="bOut">Sign out</button>
+<div id="result">Checking…</div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import { getAuth, onAuthStateChanged, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, signOut } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+
+// The testing project; the sign-in helper is this site's own copy at /__/auth/ (§675).
+const app = initializeApp({
+  apiKey:"AIzaSyDYhXzCZbsdhSU1_WzKwnIbr0rntcbVwd0",
+  authDomain:"anesthesia-kp.github.io",
+  projectId:"testing-vacation",
+  storageBucket:"testing-vacation.firebasestorage.app",
+  messagingSenderId:"498049672167",
+  appId:"1:498049672167:web:f74edac01099bfa8511342"
+}, 'signin-test');
+const auth = getAuth(app);
+
+const $ = id => document.getElementById(id);
+const standalone = (window.navigator.standalone === true) || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+$('mode').textContent = standalone ? 'Open as: Home Screen web app' : 'Open as: browser';
+
+// Tries are counted per way of signing in, kept across a redirect, cleared by Sign out.
+function getTries(){ try{ return JSON.parse(localStorage.getItem('sitTries')||'{}'); }catch(_){ return {}; } }
+function setTries(t){ try{ localStorage.setItem('sitTries', JSON.stringify(t)); }catch(_){} }
+function addTry(way){ const t=getTries(); t.way=way; t[way]=(t[way]||0)+1; setTries(t); }
+function show(text, kind){ const r=$('result'); r.textContent=text; r.className=kind||''; }
+
+let pending=false, timer=null;
+function armWatch(){
+  if(!pending || document.visibilityState!=='visible') return;
+  if(timer) clearTimeout(timer);
+  timer=setTimeout(()=>{ timer=null; if(!pending) return; pending=false;
+    if(auth.currentUser) return;
+    const t=getTries(); show('Google sign-in didn\'t finish (' + (t.way||'') + ', try ' + (t[t.way]||1) + ').', 'bad'); }, 8000);
+}
+document.addEventListener('visibilitychange', armWatch);
+window.addEventListener('focus', armWatch);
+
+function provider(){ const p=new GoogleAuthProvider(); p.setCustomParameters({prompt:'select_account'}); return p; }
+
+$('bPopup').addEventListener('click', ()=>{
+  addTry('pop-up'); pending=true; show('Signing in with pop-up…');
+  // Opened straight from the tap: nothing is waited for first.
+  signInWithPopup(auth, provider()).catch(e=>{
+    if(e && e.code==='auth/cancelled-popup-request') return;
+    pending=false; show('Pop-up sign-in failed: ' + ((e&&e.code)||e), 'bad');
+  });
+});
+$('bRedirect').addEventListener('click', ()=>{
+  addTry('redirect'); show('Signing in with redirect…');
+  signInWithRedirect(auth, provider()).catch(e=>{ show('Redirect sign-in failed: ' + ((e&&e.code)||e), 'bad'); });
+});
+$('bOut').addEventListener('click', ()=>{
+  setTries({}); pending=false;
+  signOut(auth).then(()=>show('Signed out.')).catch(e=>show('Sign out failed: ' + ((e&&e.code)||e), 'bad'));
+});
+
+getRedirectResult(auth).catch(e=>{ show('Redirect sign-in failed: ' + ((e&&e.code)||e), 'bad'); });
+onAuthStateChanged(auth, u=>{
+  if(u){
+    pending=false; if(timer){ clearTimeout(timer); timer=null; }
+    const t=getTries(); const n=t.way ? t[t.way] : 0;
+    show('Signed in as ' + (u.email||'(no e-mail)') + (t.way ? ' with ' + t.way + ', on try ' + n + '.' : '.'), 'ok');
+    setTries({}); // the next sign-in counts from 1
+  } else if(!pending && $('result').textContent==='Checking…'){
+    show('Not signed in.');
+  }
+});
+</script>
+</body>
+</html>
