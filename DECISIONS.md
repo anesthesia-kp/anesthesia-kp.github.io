@@ -690,7 +690,7 @@
 | §673 |  | THE QUICK GUIDE AND THE DECK ON A PHONE: FULL-SIZE VIDEO THAT COMES BACK BY ITSELF; THE SLIDES SHOWN INSIDE THE SITE — 6 Dec 2026 6:25–6:32 PM |  |
 | §674 |  | THE QUICK GUIDE ON A COMPUTER: FULL SCREEN, LEFT BY ITSELF AT THE END (B) — 6 Dec 2026 7:23–7:24 PM |  |
 | §675 |  | GOOGLE SIGN-IN IN THE HOME SCREEN WEB APP: A TEST PAGE FIRST, ON THE SITE'S OWN ADDRESS — 7 Dec 2026 5:52–6:05 AM |  |
-| §676 |  | "SIGNING IN…" HOLDS UNTIL THE PAGE HAS FINISHED, NOT UNTIL GOOGLE ANSWERS (build 596) — 7 Dec 2026 9:56–10:00 PM |  |
+| §676 |  | "SIGNING IN…" HOLDS UNTIL THE PAGE HAS FINISHED, NOT UNTIL GOOGLE ANSWERS (build 596) — 7 Dec 2026 9:56–10:00 PM | LIVE |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10361,4 +10361,5 @@ Status: LIVE (595 / schedule 176).
 - 3 9:59–10:00 PM his, verbatim: *"didn't we already try this?"* · *"that's exactly what the last build tried to do"* — answered: same goal as §675 items 15–17; 595's plan and its test ended "Signing in…" at Google's answer, so the page's ~0.5 s of reads were left uncovered — Claude's miss. 596 ends it when the listener has finished, as the schedule admin does; its new suite must fail on 595.
 - 4 10:00 PM his, verbatim: *"go"* — GO on build 596 (auction staff 309 / admin 475, MD + CRNA + testing) and the schedule staff page, built here.
 - 5 FILED 8 Dec 2026 ~6:05 AM (built and gated in the cloud 7 Dec ~10:05–10:15 PM; the Mac asleep from ~10:10 PM, filed when it woke — his 6:03 AM "back"): auction build 596 (staff 309 / admin 475, MD + CRNA + testing) and schedule staff 62 (admin 176 unchanged) — BUILD-LOGs; test-596 72/0, honesty FAILED on 0a41ba9 / cb56110 (42/72); rehearsal site republished. Waits for his ▶ RELEASE, then his look: "Signing in…" from the tap to the board, no "Sign in with Google" between.
-Status: BUILT (filed; waits for ▶ RELEASE).
+- 6 RELEASED by him ~6:06 AM 8 Dec 2026 (his 6:11 AM *"pushed"*): auction `e55e27c`, schedule `7d8187c`, tests `15e821c`, hub `2d850e2`; served 309 / 19 / 475 on MD, CRNA and testing and schedule 62 / 176, every changed page carrying the hold — read ~6:12 AM in his Chrome. His check, 6:11 AM, verbatim: *"works"* — CLOSED.
+Status: LIVE.
