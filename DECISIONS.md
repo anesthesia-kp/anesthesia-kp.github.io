@@ -690,6 +690,7 @@
 | §673 |  | THE QUICK GUIDE AND THE DECK ON A PHONE: FULL-SIZE VIDEO THAT COMES BACK BY ITSELF; THE SLIDES SHOWN INSIDE THE SITE — 6 Dec 2026 6:25–6:32 PM |  |
 | §674 |  | THE QUICK GUIDE ON A COMPUTER: FULL SCREEN, LEFT BY ITSELF AT THE END (B) — 6 Dec 2026 7:23–7:24 PM |  |
 | §675 |  | GOOGLE SIGN-IN IN THE HOME SCREEN WEB APP: A TEST PAGE FIRST, ON THE SITE'S OWN ADDRESS — 7 Dec 2026 5:52–6:05 AM |  |
+| §676 |  | "SIGNING IN…" HOLDS UNTIL THE PAGE HAS FINISHED, NOT UNTIL GOOGLE ANSWERS (build 596) — 7 Dec 2026 9:56–10:00 PM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10353,3 +10354,11 @@ His words, verbatim (session "Vacation Auction 6 Dec 2026 V2", his iPhone check 
 - 18 ~8:52 PM FILED: auction build 595 (staff 308 / admin 474, MD + CRNA + testing) and schedule 176 (staff 61 / admin 176) — BUILD-LOGs; test-595 57/0, honesty FAILED on a811ab4 / 134ef3b; rehearsal site republished. Waits for his ▶ RELEASE, then his look: "Signing in…" from the tap to his board.
 - 19 8:50 PM his, verbatim: *"pushed.  handoff."* — RELEASED ~8:49 PM: auction `0a41ba9`, schedule `cb56110`, tests `83ef7cc`, hub `eac23d1`; served 308 / 19 / 474 on MD, CRNA and testing and schedule 61 / 176, read ~8:52 PM in his Chrome.
 Status: LIVE (595 / schedule 176).
+
+## §676 — "SIGNING IN…" HOLDS UNTIL THE PAGE HAS FINISHED, NOT UNTIL GOOGLE ANSWERS (build 596) — 7 Dec 2026 9:56–10:00 PM
+- 1 9:56 PM his screen recording of the MD web app (his look at 595, no words), read frame by frame (`tests/docs/build596-signing-in-hold/frames-9.2-11.0s.png`): "Signing in…" ~0.3 s after he picks his account, then "Sign in with Google" again ~0.5 s, then "Loading your bids…" and the board. OWNER-FOUND.
+- 2 Read (staff 308 / admin 474 / schedule staff 61): the sign-in listener's `_siStop()` — which since 595 also puts the button back — runs the moment Google answers, before the page's own reads (~0.5 s). Same on the auction admin and the schedule staff page; not the schedule admin (its build-144 button waits for the end). Plan: `tests/docs/build596-signing-in-hold/PLAN.md`.
+- 3 9:59–10:00 PM his, verbatim: *"didn't we already try this?"* · *"that's exactly what the last build tried to do"* — answered: same goal as §675 items 15–17; 595's plan and its test ended "Signing in…" at Google's answer, so the page's ~0.5 s of reads were left uncovered — Claude's miss. 596 ends it when the listener has finished, as the schedule admin does; its new suite must fail on 595.
+- 4 10:00 PM his, verbatim: *"go"* — GO on build 596 (auction staff 309 / admin 475, MD + CRNA + testing) and the schedule staff page, built here.
+- 5 FILED 8 Dec 2026 ~6:05 AM (built and gated in the cloud 7 Dec ~10:05–10:15 PM; the Mac asleep from ~10:10 PM, filed when it woke — his 6:03 AM "back"): auction build 596 (staff 309 / admin 475, MD + CRNA + testing) and schedule staff 62 (admin 176 unchanged) — BUILD-LOGs; test-596 72/0, honesty FAILED on 0a41ba9 / cb56110 (42/72); rehearsal site republished. Waits for his ▶ RELEASE, then his look: "Signing in…" from the tap to the board, no "Sign in with Google" between.
+Status: BUILT (filed; waits for ▶ RELEASE).

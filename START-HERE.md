@@ -1,9 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 7 Dec 2026** — LIVE line: build 595 and schedule 176 released (8:49 PM 7 Dec).
+**LAST REVISED: 8 Dec 2026** — auction build 596 / schedule staff 62 filed ("Signing in…" holds until the page has finished), not yet pushed.
 
 **LIVE, verified at the pushed commit, 7 Dec 2026: auction admin 474 · staff (index) 308 · mobile 19 · schedule admin 176 / staff 61** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 8:52 PM 7 Dec in his Chrome: auction at `0a41ba9` (308 / 19 / 474, all three sites) / schedule `cb56110` (61 / 176); the last release: build 595 + schedule 176 (the Google button reads "Signing in…" from the tap until the sign-in settles — §675) — by him with ▶ RELEASE about 8:49 PM 7 Dec (auction `0a41ba9`, schedule `cb56110`, tests `83ef7cc`, hub `eac23d1`).**
+
+**FILED, NOT YET PUSHED: auction build 596 (staff 309 / admin 475, MD + CRNA + testing) and schedule staff 62 (admin 176 unchanged) — "Signing in…" holds until the page has finished the sign-in (§676).**
 
 **📥 THIS FILE IS READ FROM THE DISK — NEVER PASTED, AND NO LONGER SENT TO THE OUTPUTS COLUMN (§280, 15 Oct 2026, replacing §212; his *"yes stop that"*).** Every session opens on the short fixed message in `SESSION-START.md`, which sends Claude here. **At the hand-over (the closing checklist) — and ONLY then, never mid-session — that short message goes IN THE CHAT, in its own copy-box** (§458: commit lines no longer go in the chat) (owner, 15 Oct 2026: *"I also want you to always present the new, shortened start here message with the commit lines within the chat so it's easy to copy and start the next session.  Ensure that's remembered."* — narrowed 12:01 PM: *"next session start message should only be displayed when handoff routine is performed."*). Copy it from the file, never retype it. If a whole copy of this file is pasted anyway, the disk copy still governs (rule 13).
 
