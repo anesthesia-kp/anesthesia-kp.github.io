@@ -696,6 +696,7 @@
 | §679 |  | THE ADMIN PAGE'S RED "LIVE CONNECTION LOST" BANNER AFTER SIGN OUT → SIGN IN: LEFT AS IS — 8 Dec 2026 6:08–6:11 PM | DECLINED |
 | §680 |  | THE STAFF BID BOX: A SMALL COMBINATION LINK, GONE WHEN NONE FITS; ONE LINE WHEN NOTHING CAN BE USED; WON NUMBERS ON ONE LINE — 9 Dec 2026 6:31–6:35 AM |  |
 | §681 |  | THE POPCORNOMETER AT 0 IN 12 HOURS SAYS "QUIET" — 9 Dec 2026 9:59–10:00 AM |  |
+| §682 |  | A STAFF PAGE LEFT OPEN ON SCREEN AFTER A RELEASE: LEFT AS IS; HE OPENS THE ADMIN SITE AFTER EVERY RELEASE — 9 Dec 2026 10:11–10:12 AM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10412,3 +10413,11 @@ Session "Vacation Auction 9 Dec 2026 V1". Phase 4 live.
 - 3 Put to him: (A, recommended) "— Quiet" alone — the chip under it already says "0 changes in last 12h"; (B) "— Quiet, last change 13h ago", "no changes yet" only when there has been none since the phase began. Staff and admin together.
 - 4 10:00 AM his, verbatim: *"A.  Go."* — RULED and GO: build 598 (staff 311 / admin 476, pages only, all three sites): at 0 the label reads "— Quiet" (staff) / "Quiet" (admin); every other label unchanged.
 Status: RULED.
+
+## §682 — A STAFF PAGE LEFT OPEN ON SCREEN AFTER A RELEASE: LEFT AS IS; HE OPENS THE ADMIN SITE AFTER EVERY RELEASE — 9 Dec 2026 10:11–10:12 AM
+Session "Vacation Auction 9 Dec 2026 V1", after build 598. Nothing built.
+- 1 10:11 AM his, verbatim: *"does the admin site need to reload for the user site to update?"* · *"is that a gap?"* · *"if left open on a computer would be most likely"*.
+- 2 Read (staff 311 / admin 476): a staff page reloads to a newer build when it opens or comes back into view (at most once a minute); one left on screen is reloaded only by the push gate (`requiredBuilds`, build 139 / 268), which an admin page of the SAME site arms when it loads after a push (a 5-second "Updating the page" overlay, then the reload). Claude's first answer left the gate out and was corrected in the next reply (rule 14).
+- 3 Put to him: (A) leave as is — open each site's admin page after a release; (B, recommended) the staff page also checks `versions.json` every 10 minutes while on screen.
+- 4 10:12 AM his, verbatim: *"Leave as is, I will start opening admin site after every release to be sure"* — (A) LEFT AS IS; (B) not built. His own step; no reminder is added anywhere.
+Status: DECLINED.
