@@ -691,6 +691,9 @@
 | §674 |  | THE QUICK GUIDE ON A COMPUTER: FULL SCREEN, LEFT BY ITSELF AT THE END (B) — 6 Dec 2026 7:23–7:24 PM |  |
 | §675 |  | GOOGLE SIGN-IN IN THE HOME SCREEN WEB APP: A TEST PAGE FIRST, ON THE SITE'S OWN ADDRESS — 7 Dec 2026 5:52–6:05 AM |  |
 | §676 |  | "SIGNING IN…" HOLDS UNTIL THE PAGE HAS FINISHED, NOT UNTIL GOOGLE ANSWERS (build 596) — 7 Dec 2026 9:56–10:00 PM | LIVE |
+| §677 |  | A SHORT LOOSE DECK WITHOUT SPLIT WEEKS: "BIDDING RULES AND ALERTS" — 8 Dec 2026 12:52–12:53 PM |  |
+| §678 |  | THE PHASE 4 ROUND 1 E-MAIL SHOWED AS CODE IN APPLE MAIL: THE PHONE'S COPY, NOT THE E-MAIL — 8 Dec 2026 2:26–3:55 PM |  |
+| §679 |  | THE ADMIN PAGE'S RED "LIVE CONNECTION LOST" BANNER AFTER SIGN OUT → SIGN IN: LEFT AS IS — 8 Dec 2026 6:08–6:11 PM | DECLINED |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10363,3 +10366,29 @@ Status: LIVE (595 / schedule 176).
 - 5 FILED 8 Dec 2026 ~6:05 AM (built and gated in the cloud 7 Dec ~10:05–10:15 PM; the Mac asleep from ~10:10 PM, filed when it woke — his 6:03 AM "back"): auction build 596 (staff 309 / admin 475, MD + CRNA + testing) and schedule staff 62 (admin 176 unchanged) — BUILD-LOGs; test-596 72/0, honesty FAILED on 0a41ba9 / cb56110 (42/72); rehearsal site republished. Waits for his ▶ RELEASE, then his look: "Signing in…" from the tap to the board, no "Sign in with Google" between.
 - 6 RELEASED by him ~6:06 AM 8 Dec 2026 (his 6:11 AM *"pushed"*): auction `e55e27c`, schedule `7d8187c`, tests `15e821c`, hub `2d850e2`; served 309 / 19 / 475 on MD, CRNA and testing and schedule 62 / 176, every changed page carrying the hold — read ~6:12 AM in his Chrome. His check, 6:11 AM, verbatim: *"works"* — CLOSED.
 Status: LIVE.
+
+
+## §677 — A SHORT LOOSE DECK WITHOUT SPLIT WEEKS: "BIDDING RULES AND ALERTS" — 8 Dec 2026 12:52–12:53 PM
+Session "Vacation Auction 8 Dec 2026 V1". His words, verbatim: *"do we have an auction slide deck with alerts info, loose comp weeks, no split?"* · *"please make a short deck with that mix"* · *"also re-title it"*.
+- 1 Answered: only the full Loose walkthrough (41 slides) has that mix; both short decks (§655) carry split weeks.
+- 2 Made: the short Loose deck without its three split-week slides, with the Loose walkthrough's own menu slide (no "Split weeks"), 9 slides, cut from `Walkthrough-Loose.pptx` (4 Dec 2026) — `tests/docs/deck-bidding-rules-alerts/` (`make-deck.py`, `CHANGES.md`, `.pptx`, `.pdf`). Not an auction change (tests repo only).
+- 3 His pick (question buttons, ~12:55 PM): title **"Bidding Rules and Alerts"**, line **"Stronger bids  ·  Bid lowerings  ·  Competition weeks"** / **"Alerts  ·  Push alerts  ·  Notify if a week opens up"**; "Rolling Vacation Auction" and "2027" kept.
+- 4 Found (not changed): the Alerts slide's screenshot — the same picture as in `Walkthrough-Loose.pptx` — shows a Recent alerts line "There were changes on your split weeks:". Put to him.
+- 5 1:00 PM his, verbatim: *"I turned off split weeks though, shouldn't that auto-select the right one?"* — answered from staff 309 (`_deckFile`): yes — Loose with Split weeks off serves deck 3 (`guide/deck-3/`, md5-identical to the Loose walkthrough's menu copy); Claude's 12:58 PM answer (that the menu points to the Loose + split deck) was wrong, corrected.
+- 6 1:15 PM his, verbatim: *"I need a loose, no splits for the site when those settings are in place"* — read: deck 3 is that deck; every picture checked (OCR + by eye); the one split trace is the Alerts screenshot. Plan put to him: `tests/docs/deck-no-split-alerts/PLAN.md` (a new picture for decks 1 and 3 and the short deck; decks 2 and 4 keep theirs). Waiting for his go (§92: `guide/` is served).
+- 7 ~1:52 PM his, verbatim (question buttons): *"let's just leave it for now"* — NOT BUILT; the decks stay as they are. One line in TODO §1's CLOSED / DECLINED table.
+Status: RULED.
+
+## §678 — THE PHASE 4 ROUND 1 E-MAIL SHOWED AS CODE IN APPLE MAIL: THE PHONE'S COPY, NOT THE E-MAIL — 8 Dec 2026 2:26–3:55 PM
+Session "Vacation Auction 7 Dec 2026 V1" (continued). Nothing built.
+- 1 2:26 PM his screenshot (iPhone Mail): the message he sent through the site (Phase 4 Round 1 open) showed its raw MIME source — part headers, `=C2=A0`, `=E2=80=93`. His, verbatim: *"I just sent this message through the site"* · *"What happened?"* · *"Very frustrated that I sent an email like this to everyone"* · *"I partially copy pasted from a prior message"* · *"I did preview of the message and it looked fine"*.
+- 2 Read (mail server, tests/server/mail/lib): a `message` document goes to EmailJS as `changes` + `html` with the one template; nothing in the text reaches a header. Claude's first reading (invisible characters from the paste had upset the mail service) was a GUESS and WRONG.
+- 3 2:31 PM his, verbatim: *"Gmail app looks normal. Apple mail app looks bad"* · 3:55 PM his screenshot and words, verbatim: *"I hard closed the mail app and it was fixed"* — the same message, the same app, now normal: the e-mail was sound; Apple Mail had shown a copy that had not downloaded properly. No resend, nothing to fix; a colleague who sees code closes and reopens Mail.
+Status: ANSWERED.
+
+## §679 — THE ADMIN PAGE'S RED "LIVE CONNECTION LOST" BANNER AFTER SIGN OUT → SIGN IN: LEFT AS IS — 8 Dec 2026 6:08–6:11 PM
+Session "Vacation Auction 7 Dec 2026 V1" (continued). Nothing built.
+- 1 6:08 PM his screen recording (MD admin web app, no words): after Sign out and Sign in with Google again, the dashboard showed "LIVE CONNECTION LOST … (26 feed(s) down)" for ~8 s, then "Live connection restored"; again on a second try. ("Signing in…" held to the dashboard — 596 on the admin page.)
+- 2 Read (admin 475): signed out, every feed is refused (admin-only reads) and is marked down with retries at 5 / 15 / 30 / 60 s (`FEED_RETRY_MS`); signing back in does not retry them at once, so the banner stays until each feed's next retry (up to a minute) and phase actions are blocked meanwhile. Only after a sign-out and sign-in on the same page; a fresh open or Continue is unaffected; staff pages have no such case. Put to him: (A) leave as is; (B, recommended) retry the down feeds the moment an admin signs in.
+- 3 6:11 PM his, verbatim: *"I think it's OK. Most people won't sign out and then sign right back in. I only did it because I was testing."* — (A) LEFT AS IS; one line in TODO's CLOSED / DECLINED table.
+Status: DECLINED.
