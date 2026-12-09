@@ -1,9 +1,11 @@
 # START HERE — KP East Bay Anesthesia. Both sites. Read from the disk, never pasted.
 <!-- answers: how we work — every binding rule, once; a pointer to the map of every file and archive (`MAP.md`); the LIVE line — read from the disk every session (the owner pastes only SESSION-START.md's short message); read first, every session, then TODO's STATUS block and §1 -->
 
-**LAST REVISED: 8 Dec 2026** — LIVE line: build 596 and schedule staff 62 released (6:06 AM 8 Dec).
+**LAST REVISED: 9 Dec 2026** — auction build 597 filed (the bid box: combination link, one line when nothing can be used, won numbers on one line), not yet pushed.
 
 **LIVE, verified at the pushed commit, 8 Dec 2026: auction admin 475 · staff (index) 309 · mobile 19 · schedule admin 176 / staff 62** (the auction pages served at `/vacation/`, `/vacation/crna/` (CRNA, crna-vacation) and `/vacation/testing/` (testing-vacation); read about 6:12 AM 8 Dec in his Chrome: auction at `e55e27c` (309 / 19 / 475, all three sites) / schedule `7d8187c` (62 / 176); the last release: build 596 + schedule staff 62 ("Signing in…" holds until the page has finished the sign-in — §676) — by him with ▶ RELEASE about 6:06 AM 8 Dec (auction `e55e27c`, schedule `7d8187c`, tests `15e821c`, hub `2d850e2`).**
+
+**FILED, NOT YET PUSHED: auction build 597 (staff 310 / admin 475, MD + CRNA + testing) — the bid box: a small combination link that falls off when none fits, one line when nothing can be used, won numbers on one line (§680).**
 
 **📥 THIS FILE IS READ FROM THE DISK — NEVER PASTED, AND NO LONGER SENT TO THE OUTPUTS COLUMN (§280, 15 Oct 2026, replacing §212; his *"yes stop that"*).** Every session opens on the short fixed message in `SESSION-START.md`, which sends Claude here. **At the hand-over (the closing checklist) — and ONLY then, never mid-session — that short message goes IN THE CHAT, in its own copy-box** (§458: commit lines no longer go in the chat) (owner, 15 Oct 2026: *"I also want you to always present the new, shortened start here message with the commit lines within the chat so it's easy to copy and start the next session.  Ensure that's remembered."* — narrowed 12:01 PM: *"next session start message should only be displayed when handoff routine is performed."*). Copy it from the file, never retype it. If a whole copy of this file is pasted anyway, the disk copy still governs (rule 13).
 

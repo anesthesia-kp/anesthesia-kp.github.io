@@ -694,6 +694,7 @@
 | §677 |  | A SHORT LOOSE DECK WITHOUT SPLIT WEEKS: "BIDDING RULES AND ALERTS" — 8 Dec 2026 12:52–12:53 PM |  |
 | §678 |  | THE PHASE 4 ROUND 1 E-MAIL SHOWED AS CODE IN APPLE MAIL: THE PHONE'S COPY, NOT THE E-MAIL — 8 Dec 2026 2:26–3:55 PM |  |
 | §679 |  | THE ADMIN PAGE'S RED "LIVE CONNECTION LOST" BANNER AFTER SIGN OUT → SIGN IN: LEFT AS IS — 8 Dec 2026 6:08–6:11 PM | DECLINED |
+| §680 |  | THE STAFF BID BOX: A SMALL COMBINATION LINK, GONE WHEN NONE FITS; ONE LINE WHEN NOTHING CAN BE USED; WON NUMBERS ON ONE LINE — 9 Dec 2026 6:31–6:35 AM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10392,3 +10393,13 @@ Session "Vacation Auction 7 Dec 2026 V1" (continued). Nothing built.
 - 2 Read (admin 475): signed out, every feed is refused (admin-only reads) and is marked down with retries at 5 / 15 / 30 / 60 s (`FEED_RETRY_MS`); signing back in does not retry them at once, so the banner stays until each feed's next retry (up to a minute) and phase actions are blocked meanwhile. Only after a sign-out and sign-in on the same page; a fresh open or Continue is unaffected; staff pages have no such case. Put to him: (A) leave as is; (B, recommended) retry the down feeds the moment an admin signs in.
 - 3 6:11 PM his, verbatim: *"I think it's OK. Most people won't sign out and then sign right back in. I only did it because I was testing."* — (A) LEFT AS IS; one line in TODO's CLOSED / DECLINED table.
 Status: DECLINED.
+
+## §680 — THE STAFF BID BOX: A SMALL COMBINATION LINK, GONE WHEN NONE FITS; ONE LINE WHEN NOTHING CAN BE USED; WON NUMBERS ON ONE LINE — 9 Dec 2026 6:31–6:35 AM
+Session "Vacation Auction 9 Dec 2026 V1". Phase 4 live. Nothing built yet (§92: this is the go to PLAN it; the build waits for his go).
+- 1 6:31–6:33 AM his screenshots (staff bid box, a week where nothing can be chosen), verbatim: *"This doesn't look good.  P4 is live and I think this could be better."* · *"we tell users no combo bids are available, but don't say the same about regular bids.  Combo bids box is huge, doesn't make sense for something that's not commonly used."* · *"I thought we grouped these better"* · *"we group some of them"*.
+- 2 Read (staff 309): the full-width "Combination bids ›" button (§285) with "None available to you on this week"; no line says no single number can be used; build 261 already hides Continue and opens the reasons when nothing can be chosen; `_naWhyLines` groups only reason lines whose words are identical, and R2 (§343) names each won number's week and phase, so won numbers never share a line (§343's plan said "groups numbers by reason, one line each"); the reasons box cuts off at the bottom with a fade.
+- 3 Put to him (1) a small underlined "Combination bids ›" link in place of the full-width button; (2) no combination usable on this week: no link and no line; (3) nothing usable at all: one line "You have no bids you can use on this week." in place of "Bid Level", the reasons open at full height, no chip row, the button "Close"; (4) won numbers on one line: "1, 2, 4–6, 10 — already won in an earlier phase, so they can't be used again."
+- 4 6:35 AM his, verbatim: *"I like 1, just make sure it's visible.  When no combo bids available, have it fall off.  I like 3.  4 - go with your rec."* — RULED: (1) the small link, clearly visible; (2) it falls off when no combination is usable on the week; (3) as put; (4) as put (one number: "2 — already won in an earlier phase, so it can't be used again.").
+- 5 Claude, ~6:40 AM (wording, the rec corrected on the code): a number won in Phase 4 Round 1 is "won" in Round 2 too (`getPriorPhaseUsedPriorities` counts every completed phase or round), so "in an earlier phase" is not always true — the line reads **"1, 2, 4–6, 10 — already won, so they can't be used again."** (one number: "… so it can't be used again."). Plan: `tests/docs/build597-bid-box/PLAN.md`.
+- 6 6:37 AM his, verbatim: *"build in the cloud.  mac will be unavailable.  ok to push during p4."* — GO for build 597 (staff 310, pages only, all three sites), built in the cloud (§563); release during Phase 4 allowed.
+Status: RULED.
