@@ -695,6 +695,7 @@
 | §678 |  | THE PHASE 4 ROUND 1 E-MAIL SHOWED AS CODE IN APPLE MAIL: THE PHONE'S COPY, NOT THE E-MAIL — 8 Dec 2026 2:26–3:55 PM |  |
 | §679 |  | THE ADMIN PAGE'S RED "LIVE CONNECTION LOST" BANNER AFTER SIGN OUT → SIGN IN: LEFT AS IS — 8 Dec 2026 6:08–6:11 PM | DECLINED |
 | §680 |  | THE STAFF BID BOX: A SMALL COMBINATION LINK, GONE WHEN NONE FITS; ONE LINE WHEN NOTHING CAN BE USED; WON NUMBERS ON ONE LINE — 9 Dec 2026 6:31–6:35 AM |  |
+| §681 |  | THE POPCORNOMETER AT 0 IN 12 HOURS SAYS "QUIET" — 9 Dec 2026 9:59–10:00 AM |  |
 <!-- DECISIONS-INDEX:END -->
 
 ---
@@ -10402,4 +10403,12 @@ Session "Vacation Auction 9 Dec 2026 V1". Phase 4 live. Nothing built yet (§92:
 - 4 6:35 AM his, verbatim: *"I like 1, just make sure it's visible.  When no combo bids available, have it fall off.  I like 3.  4 - go with your rec."* — RULED: (1) the small link, clearly visible; (2) it falls off when no combination is usable on the week; (3) as put; (4) as put (one number: "2 — already won in an earlier phase, so it can't be used again.").
 - 5 Claude, ~6:40 AM (wording, the rec corrected on the code): a number won in Phase 4 Round 1 is "won" in Round 2 too (`getPriorPhaseUsedPriorities` counts every completed phase or round), so "in an earlier phase" is not always true — the line reads **"1, 2, 4–6, 10 — already won, so they can't be used again."** (one number: "… so it can't be used again."). Plan: `tests/docs/build597-bid-box/PLAN.md`.
 - 6 6:37 AM his, verbatim: *"build in the cloud.  mac will be unavailable.  ok to push during p4."* — GO for build 597 (staff 310, pages only, all three sites), built in the cloud (§563); release during Phase 4 allowed.
+Status: RULED.
+
+## §681 — THE POPCORNOMETER AT 0 IN 12 HOURS SAYS "QUIET" — 9 Dec 2026 9:59–10:00 AM
+Session "Vacation Auction 9 Dec 2026 V1". Phase 4 live.
+- 1 9:59 AM his screenshot (staff Popcornometer: "— Quiet, no changes yet" over "0 changes in last 12h"), verbatim: *"This doesn't really say the truth when there were changes 13 hours ago"*.
+- 2 Read (staff 310 `popcornStatus`, admin 475 the same, "Quiet — no changes yet"): the label is chosen from the 12-hour count alone, so 0 in the window reads "no changes yet" even with changes earlier in the phase.
+- 3 Put to him: (A, recommended) "— Quiet" alone — the chip under it already says "0 changes in last 12h"; (B) "— Quiet, last change 13h ago", "no changes yet" only when there has been none since the phase began. Staff and admin together.
+- 4 10:00 AM his, verbatim: *"A.  Go."* — RULED and GO: build 598 (staff 311 / admin 476, pages only, all three sites): at 0 the label reads "— Quiet" (staff) / "Quiet" (admin); every other label unchanged.
 Status: RULED.
